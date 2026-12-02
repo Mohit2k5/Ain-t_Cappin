@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="560" viewBox="0 0 920 560" style="background:#0f172a;font-family:Segoe UI,Arial,sans-serif;">
+<text x="460" y="40" fill="#f8fafc" font-size="22" font-weight="bold" text-anchor="middle">Evaluation Criteria Comparison (V1–V4)</text>
+<text x="460" y="64" fill="#94a3b8" font-size="14" text-anchor="middle">Controlled Gemini 2.5 Flash Evaluation on Frozen Sentence-Transformer Evidence (n=10)</text>
+<rect x="210" y="78" width="14" height="14" rx="3" fill="#38bdf8"/>
+<text x="230" y="90" fill="#e2e8f0" font-size="13">Verdict Accuracy (/4)</text>
+<rect x="405" y="78" width="14" height="14" rx="3" fill="#34d399"/>
+<text x="425" y="90" fill="#e2e8f0" font-size="13">Evidence Grounding (/4)</text>
+<rect x="600" y="78" width="14" height="14" rx="3" fill="#a78bfa"/>
+<text x="620" y="90" fill="#e2e8f0" font-size="13">Output Format (/2)</text>
+<line x1="100" y1="460.0" x2="860" y2="460.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="465.0" fill="#94a3b8" font-size="12" text-anchor="end">0.0</text>
+<line x1="100" y1="372.5" x2="860" y2="372.5" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="377.5" fill="#94a3b8" font-size="12" text-anchor="end">1.0</text>
+<line x1="100" y1="285.0" x2="860" y2="285.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="290.0" fill="#94a3b8" font-size="12" text-anchor="end">2.0</text>
+<line x1="100" y1="197.5" x2="860" y2="197.5" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="202.5" fill="#94a3b8" font-size="12" text-anchor="end">3.0</text>
+<line x1="100" y1="110.0" x2="860" y2="110.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="115.0" fill="#94a3b8" font-size="12" text-anchor="end">4.0</text>
+<line x1="100" y1="110" x2="100" y2="460" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="460" x2="860" y2="460" stroke="#475569" stroke-width="2"/>
+<rect x="136.0" y="215.0" width="34" height="245.0" rx="4" fill="#38bdf8"/>
+<text x="153.0" y="209.0" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">2.8</text>
+<rect x="178.0" y="180.0" width="34" height="280.0" rx="4" fill="#34d399"/>
+<text x="195.0" y="174.0" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.2</text>
+<rect x="220.0" y="285.0" width="34" height="175.0" rx="4" fill="#a78bfa"/>
+<text x="237.0" y="279.0" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">2.0</text>
+<text x="195.0" y="488" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">V1</text>
+<rect x="326.0" y="197.5" width="34" height="262.5" rx="4" fill="#38bdf8"/>
+<text x="343.0" y="191.5" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.0</text>
+<rect x="368.0" y="180.0" width="34" height="280.0" rx="4" fill="#34d399"/>
+<text x="385.0" y="174.0" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.2</text>
+<rect x="410.0" y="285.0" width="34" height="175.0" rx="4" fill="#a78bfa"/>
+<text x="427.0" y="279.0" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">2.0</text>
+<text x="385.0" y="488" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">V2</text>
+<rect x="516.0" y="162.5" width="34" height="297.5" rx="4" fill="#38bdf8"/>
+<text x="533.0" y="156.5" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.4</text>
+<rect x="558.0" y="162.5" width="34" height="297.5" rx="4" fill="#34d399"/>
+<text x="575.0" y="156.5" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.4</text>
+<rect x="600.0" y="293.8" width="34" height="166.2" rx="4" fill="#a78bfa"/>
+<text x="617.0" y="287.8" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">1.9</text>
+<text x="575.0" y="488" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">V3</text>
+<rect x="706.0" y="197.5" width="34" height="262.5" rx="4" fill="#38bdf8"/>
+<text x="723.0" y="191.5" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.0</text>
+<rect x="748.0" y="162.5" width="34" height="297.5" rx="4" fill="#34d399"/>
+<text x="765.0" y="156.5" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">3.4</text>
+<rect x="790.0" y="285.0" width="34" height="175.0" rx="4" fill="#a78bfa"/>
+<text x="807.0" y="279.0" fill="#f8fafc" font-size="11" font-weight="bold" text-anchor="middle">2.0</text>
+<text x="765.0" y="488" fill="#e2e8f0" font-size="15" font-weight="bold" text-anchor="middle">V4</text>
+</svg>

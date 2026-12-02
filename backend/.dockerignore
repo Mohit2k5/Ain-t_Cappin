@@ -17,8 +17,10 @@ __pycache__/
 *.egg
 *.egg-info/
 
-# Tests (not needed in production image)
+# Tests & Evaluation artifacts (not needed in production image)
 tests/
+evaluation/
+scripts/
 
 # Dev/CI tooling
 .pytest_cache/

@@ -1,0 +1,16 @@
+{
+  "baseline_run": {
+    "passed": 74,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 138.97
+  },
+  "post_milestone3_run": {
+    "passed": 83,
+    "failed": 0,
+    "skipped": 0,
+    "duration_seconds": 115.01,
+    "new_tests_file": "tests/test_milestone3_prompts.py",
+    "results_log": "evaluation/milestone3/regression_tests/pytest_results.txt"
+  }
+}

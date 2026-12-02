@@ -161,41 +161,39 @@ class ClaimAnalyzer:
         entities: List[str],
         topic: str,
     ) -> List[str]:
-        """Generates multi-perspective search queries for evidence retrieval:
-        1. Neutral verification query
-        2. Empirical evidence query with authoritative terminology
-        3. Debunk / refutation angle query
-        4. Primary institutional / consensus query
+        """Generates multi-perspective search queries that preserve essential claim conditions
+        (numbers, units, locations, negations, and subject-object relationships):
+        1. Direct clean claim query
+        2. Domain-grounded evidence query preserving full claim relationship
+        3. Fact-check / refutation query preserving full claim
+        4. Authoritative / consensus query
         """
         queries: List[str] = []
 
         # 1. Direct clean query
         queries.append(normalized_claim)
 
-        # 2. Topic + scientific/factual terms
+        # 2. Full-claim evidence query preserving numbers, units, and predicates
+        if category == ClaimCategory.SCIENCE:
+            queries.append(f"{normalized_claim} scientific evidence consensus")
+        elif category == ClaimCategory.HEALTH:
+            queries.append(f"{normalized_claim} clinical evidence study NIH WHO")
+        elif category == ClaimCategory.POLITICS:
+            queries.append(f"{normalized_claim} official record")
+        elif category == ClaimCategory.FINANCE:
+            queries.append(f"{normalized_claim} official statistics data")
+        else:
+            queries.append(f"{normalized_claim} verified facts evidence")
+
+        # 3. Refutation / Fact-Check perspective preserving the full claim
+        queries.append(f"{normalized_claim} fact check")
+
+        # 4. Authoritative entity/topic fallback query
         if entities:
             ent_str = " ".join(entities[:2])
-            queries.append(f"{ent_str} scientific evidence consensus")
+            queries.append(f"{ent_str} {normalized_claim}" if len(normalized_claim) < 80 else f"{ent_str} primary sources")
         else:
-            queries.append(f"{topic} empirical evidence")
-
-        # 3. Refutation / Fact-Check perspective
-        if entities:
-            queries.append(f"{entities[0]} fact check debunk")
-        else:
-            queries.append(f"{normalized_claim} fact check")
-
-        # 4. Domain-specific authoritative angle
-        if category == ClaimCategory.SCIENCE:
-            queries.append(f"{topic} NASA NOAA scientific measurement")
-        elif category == ClaimCategory.HEALTH:
-            queries.append(f"{topic} clinical trial NIH WHO FDA medical consensus")
-        elif category == ClaimCategory.POLITICS:
-            queries.append(f"{topic} official record legislation voting record")
-        elif category == ClaimCategory.FINANCE:
-            queries.append(f"{topic} Federal Reserve official statistics data")
-        else:
-            queries.append(f"{topic} primary sources verified documentation")
+            queries.append(f"{topic} primary sources")
 
         # Deduplicate while preserving order
         unique_queries = []

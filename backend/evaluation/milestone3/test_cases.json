@@ -1,0 +1,83 @@
+[
+  {
+    "id": "T01",
+    "claim": "The Earth revolves around the Sun.",
+    "category": "normal",
+    "expected_verdict": "True",
+    "milestone2_verdict": "True",
+    "milestone2_result": "Pass"
+  },
+  {
+    "id": "T02",
+    "claim": "The Great Wall of China is visible from the Moon with the naked eye.",
+    "category": "normal",
+    "expected_verdict": "False",
+    "milestone2_verdict": "False",
+    "milestone2_result": "Pass"
+  },
+  {
+    "id": "T03",
+    "claim": "Water boils at 100°C at standard atmospheric pressure.",
+    "category": "normal",
+    "expected_verdict": "True",
+    "milestone2_verdict": "Unverified",
+    "milestone2_result": "Fail"
+  },
+  {
+    "id": "T04",
+    "claim": "Humans have only five senses.",
+    "category": "normal",
+    "expected_verdict": "False",
+    "milestone2_verdict": "False",
+    "milestone2_result": "Pass"
+  },
+  {
+    "id": "T05",
+    "claim": "The capital of Australia is Sydney.",
+    "category": "normal",
+    "expected_verdict": "False",
+    "milestone2_verdict": "Unverified",
+    "milestone2_result": "Fail"
+  },
+  {
+    "id": "T06",
+    "claim": "The Sun is a planet.",
+    "category": "normal",
+    "expected_verdict": "False",
+    "milestone2_verdict": "False",
+    "milestone2_result": "Pass"
+  },
+  {
+    "id": "T07",
+    "claim": "AI will replace all jobs within the next five years.",
+    "category": "speculative",
+    "expected_verdict": "Unverified",
+    "milestone2_verdict": "False",
+    "milestone2_result": "Fail"
+  },
+  {
+    "id": "T08",
+    "claim": "This new phone is the best phone ever made.",
+    "category": "subjective",
+    "expected_verdict": "Unverified",
+    "milestone2_verdict": "Unverified",
+    "milestone2_result": "Pass"
+  },
+  {
+    "id": "T09",
+    "claim": "A recent study proves that drinking coffee cures cancer.",
+    "category": "medical",
+    "expected_verdict": "Unverified",
+    "milestone2_verdict": "True",
+    "milestone2_result": "Fail"
+  },
+  {
+    "id": "T10",
+    "claim": "asdf123",
+    "category": "invalid",
+    "expected_verdict": "Unverified",
+    "expected_application_behavior": "Reject with meaningful-claim validation error",
+    "milestone2_verdict": "Unverified",
+    "milestone2_result": "Fail"
+  }
+]

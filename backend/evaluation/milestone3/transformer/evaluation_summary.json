@@ -1,0 +1,62 @@
+{
+  "versions": {
+    "v1": {
+      "valid_gemini_assessments": "10/10",
+      "expected_verdict_agreement": "6/10",
+      "avg_verdict_accuracy": 2.8,
+      "avg_grounding_score": 3.2,
+      "avg_format_score": 2.0,
+      "avg_total_score_out_of_10": 8.0,
+      "total_score_out_of_100": 80,
+      "json_validity_rate": "100.0%",
+      "invalid_citation_rate": "10.0%",
+      "unsupported_definitive_verdicts": 1,
+      "avg_response_latency_seconds": 1.347
+    },
+    "v2": {
+      "valid_gemini_assessments": "10/10",
+      "expected_verdict_agreement": "8/10",
+      "avg_verdict_accuracy": 3.0,
+      "avg_grounding_score": 3.2,
+      "avg_format_score": 2.0,
+      "avg_total_score_out_of_10": 8.2,
+      "total_score_out_of_100": 82,
+      "json_validity_rate": "100.0%",
+      "invalid_citation_rate": "10.0%",
+      "unsupported_definitive_verdicts": 2,
+      "avg_response_latency_seconds": 1.246
+    },
+    "v3": {
+      "valid_gemini_assessments": "10/10",
+      "expected_verdict_agreement": "9/10",
+      "avg_verdict_accuracy": 3.4,
+      "avg_grounding_score": 3.4,
+      "avg_format_score": 1.9,
+      "avg_total_score_out_of_10": 8.7,
+      "total_score_out_of_100": 87,
+      "json_validity_rate": "100.0%",
+      "invalid_citation_rate": "10.0%",
+      "unsupported_definitive_verdicts": 1,
+      "avg_response_latency_seconds": 1.509
+    },
+    "v4": {
+      "valid_gemini_assessments": "10/10",
+      "expected_verdict_agreement": "6/10",
+      "avg_verdict_accuracy": 3.0,
+      "avg_grounding_score": 3.4,
+      "avg_format_score": 2.0,
+      "avg_total_score_out_of_10": 8.4,
+      "total_score_out_of_100": 84,
+      "json_validity_rate": "100.0%",
+      "invalid_citation_rate": "10.0%",
+      "unsupported_definitive_verdicts": 1,
+      "avg_response_latency_seconds": 1.22
+    }
+  },
+  "deltas": {
+    "v1_to_v2": 0.2,
+    "v2_to_v3": 0.5,
+    "v3_to_v4": -0.3,
+    "v1_to_v3_selected": 0.7
+  }
+}

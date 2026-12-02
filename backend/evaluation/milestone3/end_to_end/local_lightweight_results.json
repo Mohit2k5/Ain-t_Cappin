@@ -1,0 +1,1323 @@
+{
+  "label": "local-lightweight",
+  "evaluated_at_utc": "2026-12-02T06:45:45.075984+00:00",
+  "total_cases": 10,
+  "passed": 10,
+  "results": [
+    {
+      "test_id": "T01",
+      "claim": "The Earth revolves around the Sun.",
+      "category": "normal",
+      "expected_result": "True",
+      "http_status": 200,
+      "final_verdict": "True",
+      "confidence_score": 73.0,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 2,
+      "response_time_s": 6.43,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "The Earth revolves around the Sun.",
+        "verdict": "True",
+        "explanation": "The retrieved evidence consistently confirms that the Earth revolves around the Sun in an elliptical orbit, driven by the Sun's gravity and taking approximately one year to complete.",
+        "evidence": [
+          {
+            "text": "What Does the World Revolve Around? (The Science of Earth's Rotation)\n\nWhy Does the Earth Revolve Around the Sun?\n\nThe Earth revolves around the Sun because of the force of gravity. The Sun’s gravity pulls on the Earth, and this force causes the Earth to orbit the Sun. The Earth’s orbit is not perfectly circular, but it is an ellipse. The Earth’s closest approach to the Sun is called perihelion, and its farthest distance from the Sun is called aphelion.",
+            "source": "What Does the World Revolve Around? (The Science of Earth's Rotation)",
+            "url": "https://www.buffalorifles.org?p=11907",
+            "relationship": "supports",
+            "relevance": 0.79
+          },
+          {
+            "text": "Solar System and the other objects that revolve around the Sun.\n\nWhat Does the World Revolve Around? The Earth revolves around the Sun. This is a fact that has been known for centuries, and it is one of the fundamental principles of astronomy. The Earth’s orbit around the Sun is elliptical, and it takes one year for the Earth to complete one revolution around the Sun. [...] The Earth’s rotation causes day and night. When the Earth’s surface is facing the Sun, it is daytime. When the Earth’s surface is facing away from the Sun, it is nighttime.",
+            "source": "What Does the World Revolve Around? (The Science of Earth's Rotation)",
+            "url": "https://www.buffalorifles.org?p=11907",
+            "relationship": "supports",
+            "relevance": 0.78
+          },
+          {
+            "text": "approach to the Sun is called perihelion, and its farthest distance from the Sun is called aphelion. How Long Does it Take the Earth to Revolve Around the Sun? [...] In this article, we have explored the Earth’s rotation and revolution, and we have learned about the Solar System and the other objects that revolve around the Sun.\n\nWhat Does the World Revolve Around?",
+            "source": "What Does the World Revolve Around? (The Science of Earth's Rotation)",
+            "url": "https://www.buffalorifles.org?p=11907",
+            "relationship": "supports",
+            "relevance": 0.77
+          },
+          {
+            "text": "acing the Sun, it is daytime. When the Earth’s surface is facing away from the Sun, it is nighttime. The Earth’s Revolution\n\nThe Earth also revolves around the Sun once every 365.24 days. This means that the Earth travels in a circle around the Sun, with the Sun at the center.",
+            "source": "What Does the World Revolve Around? (The Science of Earth's Rotation)",
+            "url": "https://www.buffalorifles.org?p=11907",
+            "relationship": "supports",
+            "relevance": 0.74
+          },
+          {
+            "text": "How the Earth Rotates and Revolves Around the Sun? - The Institute for Environmental Research and Education\n\nThe Earth doesn’t just spin; it also revolves around the Sun in an elliptical orbit. This revolution, combined with the Earth’s axial tilt, is responsible for the changing seasons. The complete orbit takes approximately 365.25 days, which is why we have a leap year every four years.",
+            "source": "How the Earth Rotates and Revolves Around the Sun? - The Institute for Environmental Research and Education",
+            "url": "https://iere.org/how-the-earth-rotates-and-revolves-around-the-sun",
+            "relationship": "supports",
+            "relevance": 0.68
+          }
+        ],
+        "sources": [
+          {
+            "name": "What Does the World Revolve Around? (The Science of Earth's Rotation)",
+            "domain": "buffalorifles.org",
+            "url": "https://www.buffalorifles.org?p=11907",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "How the Earth Rotates and Revolves Around the Sun? - The Institute for Environmental Research and Education",
+            "domain": "iere.org",
+            "url": "https://iere.org/how-the-earth-rotates-and-revolves-around-the-sun",
+            "publication_date": null,
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 73.0,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=64.0, S=52.0, A=100.0, M=100.0 -> Score 73.0/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: Science",
+          "Passages Analyzed: 5",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 6.429,
+          "processing_time_ms": 6429,
+          "category": "Science",
+          "entities": [
+            "The Earth",
+            "Sun"
+          ],
+          "search_queries": [
+            "The Earth revolves around the Sun.",
+            "The Earth revolves around the Sun. scientific evidence consensus",
+            "The Earth revolves around the Sun. fact check",
+            "The Earth Sun The Earth revolves around the Sun."
+          ],
+          "queries_executed": [
+            "The Earth revolves around the Sun.",
+            "The Earth revolves around the Sun. scientific evidence consensus",
+            "The Earth revolves around the Sun. fact check",
+            "The Earth Sun The Earth revolves around the Sun."
+          ],
+          "total_sources_found": 7,
+          "candidate_sources_found": 7,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 9237,
+          "total_chunks_indexed": 5,
+          "retrieved_passages_count": 5,
+          "passages_retrieved": 5,
+          "unique_sources": 2,
+          "is_insufficient_evidence": false,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): True - Direct empirical observations support the claim with weight 3.76 vs 0.00.",
+            "Perspective 2 (Falsification & Refutation): True - No credible refutations found; assertions withstand critical scrutiny.",
+            "Perspective 3 (Consensus & Methodology): True - Authoritative institutional consensus supports the accuracy of the claim."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T02",
+      "claim": "The Great Wall of China is visible from the Moon with the naked eye.",
+      "category": "normal",
+      "expected_result": "False",
+      "http_status": 200,
+      "final_verdict": "False",
+      "confidence_score": 62.8,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 4,
+      "response_time_s": 4.091,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "The Great Wall of China is visible from the Moon with the naked eye.",
+        "verdict": "False",
+        "explanation": "Conclusively refuted by physics, astronaut testimony, and NASA. The Great Wall blends into the surrounding landscape due to its materials and is far too narrow to be resolved by the human eye from lunar distances.",
+        "evidence": [
+          {
+            "text": "y You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz In short, the century-old claim that the Great Wall is visible from the Moon is false, conclusively refuted by physics and astronaut testimony, including Apollo-era observations. The more nuanced statement is that parts of the Great Wall can be seen from low Earth orbit, but only with magnification and under favorable conditions, and even then the sighting is difficult and not reliably discernible to the naked eye. NASA, Scientific American, Britannica, BBC Sky at Night, and peer-reviewed",
+            "source": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+            "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+            "relationship": "contradicts",
+            "relevance": 0.73
+          },
+          {
+            "text": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+            "source": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+            "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+            "relationship": "contradicts",
+            "relevance": 0.71
+          },
+          {
+            "text": "f being the only work of human hands on the globe visible from the moon,\" though he named no source. The claim was still circulating in the 1930s. Scientific American says a 1932 Ripley's Believe It or Not! cartoon called the wall \"the mightiest work of man, the only one that would be visible to the human eye from the moon.\"",
+            "source": "Can You Really See the Great Wall of China From Space?",
+            "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+            "relationship": "supports",
+            "relevance": 0.59
+          },
+          {
+            "text": ", and certainly from the Moon 384,400 kilometers away, the Great Wall is invisible to the naked eye. That claim remains the most stubborn entry inGreat Wall facts and myths. It endures because people mistake total length for visual width. Put real measurements beside human eyesight and orbital distance, and the rumor collapses.\n\nNASA's Earth Science and Remote Sensing office states plainly that the Great Wall cannot be seen from the Moon and is not a naked-eye landmark from low Earth orbit.",
+            "source": "Can You See the Great Wall From Space? NASA Fact Check",
+            "url": "https://greatwalltravelguide.com/can-you-see-the-great-wall-of-china-from-space",
+            "relationship": "contradicts",
+            "relevance": 0.63
+          },
+          {
+            "text": "The evidence converges from every direction. Apollo astronauts who stood on the Moon — Armstrong, Bean, Irwin — and those who orbited it — Collins, Lovell — unanimously reported that no human-made object of any kind was visible from lunar distance. NASA states directly that the Wall “certainly isn’t visible from the Moon.” China’s first astronaut, Yang Liwei, could not see it even from low Earth orbit, hundreds of kilometres closer, prompting his country’s education ministry to strip the claim [...] The Moon sits, on average, about 384,400 kilometres from Earth. A six-metre-wide wall at that distance subtends an angle so small it is difficult to grasp intuitively. Worked out, it is roughly two ten-thousandths of an arcminute — while the healthy human eye, under ideal conditions, can resolve details no finer than about one arcminute. The Wall from the Moon is some five thousand times smaller than the smallest detail the naked eye can distinguish. [...] NASA has addressed the claim directly, and its position leaves no room for the Moon version. The agency states that the Great Wall “generally isn’t” visible to the unaided eye even in low Earth orbit, and “certainly isn’t visible from the Moon.” The physical reason NASA gives is straightforward: the Wall was built from local stone, earth, and clay, so it tends to match the color and texture of the ground on either side of it. It is a long, low structure made of the very landscape it crosses.",
+            "source": "No, You Cannot See the Great Wall of China From the Moon",
+            "url": "https://proofnews.biz.id/blog/great-wall-visible-from-moon-fact-check",
+            "relationship": "contradicts",
+            "relevance": 0.69
+          },
+          {
+            "text": "wall \"the mightiest work of man, the only one that would be visible to the human eye from the moon.\" UNESCO says the wall's sections, built from the 3rd century BC to the 17th century AD, run to more than 20,000 kilometers in total. Live Science puts most of the wall at under 6 meters wide, and the astronomer Phil Plait, writing in Scientific American in 2024, says one of the wider parts \"might be 10 meters.\" What's more, Scientific American reported in 2008 that the wall's mixture of stone and clay blends into the surrounding land.",
+            "source": "Can You Really See the Great Wall of China From Space?",
+            "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+            "relationship": "supports",
+            "relevance": 0.58
+          },
+          {
+            "text": "ay 19 said the feature \"is actually a river running into the Miyun Reservoir, northeast of Beijing.\" The claim has two parts, and neither survives the evidence, since the wall cannot be seen by the naked eye from the Moon at all. From low orbit it is not the only human work visible, and it is far from the easiest. In the right conditions, such as a low sun or fresh snow, sections may show up, and a few astronauts say they saw them. Lulla called it \"very, very difficult\" to pick the wall out in astronaut photography. For now, the Great Wall remains far easier to admire from its own ramparts than from orbit.",
+            "source": "Can You Really See the Great Wall of China From Space?",
+            "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+            "relationship": "contradicts",
+            "relevance": 0.62
+          },
+          {
+            "text": "il (2024).No, You Can't See the Great Wall of China from Space. Scientific American, August 9, 2024. Gerbis, Nicholas (2012).Is the Great Wall of China Really Visible from Space?Live Science, September 12, 2012.\n\nMikkelson, David (2001).Is the Great Wall of China Visible from the Moon?Snopes, published November 11, 2001.\n\nEuropean Space Agency (2004).Correction: 'Great Wall of China' image was a river. Notice dated May 19, 2004, as reposted by Times Higher Education.",
+            "source": "Can You Really See the Great Wall of China From Space?",
+            "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+            "relationship": "supports",
+            "relevance": 0.67
+          }
+        ],
+        "sources": [
+          {
+            "name": "Why You Cannot See the Great Wall of China From the Moon, and When It’s Visible From Orbit - Fact Fizz",
+            "domain": "factfizz.com",
+            "url": "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "Can You Really See the Great Wall of China From Space?",
+            "domain": "ancient-origins.net",
+            "url": "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450",
+            "publication_date": "2026-11-27",
+            "quality_score": 52.0
+          },
+          {
+            "name": "Can You See the Great Wall From Space? NASA Fact Check",
+            "domain": "greatwalltravelguide.com",
+            "url": "https://greatwalltravelguide.com/can-you-see-the-great-wall-of-china-from-space",
+            "publication_date": "2026-08-14",
+            "quality_score": 52.0
+          },
+          {
+            "name": "No, You Cannot See the Great Wall of China From the Moon",
+            "domain": "proofnews.biz.id",
+            "url": "https://proofnews.biz.id/blog/great-wall-visible-from-moon-fact-check",
+            "publication_date": null,
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 62.8,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=54.9, S=52.0, A=64.8, M=100.0 -> Score 62.8/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: Science",
+          "Passages Analyzed: 8",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 4.089,
+          "processing_time_ms": 4089,
+          "category": "Science",
+          "entities": [
+            "The Great Wall",
+            "China",
+            "Moon"
+          ],
+          "search_queries": [
+            "The Great Wall of China is visible from the Moon with the naked eye.",
+            "The Great Wall of China is visible from the Moon with the naked eye. scientific evidence consensus",
+            "The Great Wall of China is visible from the Moon with the naked eye. fact check",
+            "The Great Wall China The Great Wall of China is visible from the Moon with the naked eye."
+          ],
+          "queries_executed": [
+            "The Great Wall of China is visible from the Moon with the naked eye.",
+            "The Great Wall of China is visible from the Moon with the naked eye. scientific evidence consensus",
+            "The Great Wall of China is visible from the Moon with the naked eye. fact check",
+            "The Great Wall China The Great Wall of China is visible from the Moon with the naked eye."
+          ],
+          "total_sources_found": 7,
+          "candidate_sources_found": 7,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 18114,
+          "total_chunks_indexed": 8,
+          "retrieved_passages_count": 8,
+          "passages_retrieved": 8,
+          "unique_sources": 4,
+          "is_insufficient_evidence": false,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): False - Empirical observations contradict the claim with contradictory weight 3.38 vs supporting 1.84.",
+            "Perspective 2 (Falsification & Refutation): False - Identified 5 refutation points indicating the claim is contradicted or misleading.",
+            "Perspective 3 (Consensus & Methodology): False - Authoritative scientific and journalistic consensus unanimously contradicts the statement."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T03",
+      "claim": "Water boils at 100°C at standard atmospheric pressure.",
+      "category": "normal",
+      "expected_result": "True",
+      "http_status": 200,
+      "final_verdict": "True",
+      "confidence_score": 73.4,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 3,
+      "response_time_s": 6.178,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "Water boils at 100°C at standard atmospheric pressure.",
+        "verdict": "True",
+        "explanation": "The retrieved evidence confirms that pure water boils at 100 degrees Celsius at standard atmospheric pressure.",
+        "evidence": [
+          {
+            "text": "Why Water Boils At 100°C: The Ultimate Guide\n\nwith more force, vibrating more vigorously, and trying to break free. Once the water reaches its boiling point, which for pure water at standard atmospheric pressure is 100 degrees Celsius, something remarkable happens. The molecules have accumulated enough energy to completely overcome the intermolecular forces holding them in the liquid state. They are no longer content to just slide past each other; they want to escape! At this point, tiny bubbles of water vapor begin to form within the [...] Atmospheric pressure plays an incredibly significant, yet often overlooked, role in determining the boiling point of water. Most of us assume that water always boils at 100 degrees Celsius (or 212 degrees Fahrenheit), but that’s only true at standard atmospheric pressure, which is roughly the pressure you’d experience at sea level. Think of the surface of the water in an open pot. It’s not just sitting there; it’s constantly being pushed down by the weight of the air above it—that’s atmospheric",
+            "source": "Why Water Boils At 100°C: The Ultimate Guide",
+            "url": "https://giftsandentertainment.roche.com/open-outlook/why-water-boils-at-100degc-the-ultimate-guide-1764806128",
+            "relationship": "supports",
+            "relevance": 0.72
+          },
+          {
+            "text": "Does Water Boil At 100°C? The Science Explained\n\nNow, here’s where it gets interesting. The boiling point of water isn’t a fixed number written in stone. It’s actually dependent on the surrounding pressure. At sea level, the atmospheric pressure is considered “standard,” and that’s where water boils at our familiar 100°C. But if you change the pressure, you change the boiling point. Think of it like trying to open a door. If someone’s pushing against it (high pressure), you need more force (higher temperature) to open it (boil the water). If",
+            "source": "Does Water Boil At 100°C? The Science Explained",
+            "url": "https://profile.ppc.gandaki.gov.np/gandaki-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+            "relationship": "supports",
+            "relevance": 0.72
+          },
+          {
+            "text": "Now, here’s where it gets interesting. The boiling point of water isn’t a fixed number written in stone. It’s actually dependent on the surrounding pressure. At sea level, the atmospheric pressure is considered “standard,” and that’s where water boils at our familiar 100°C. But if you change the pressure, you change the boiling point. Think of it like trying to open a door. If someone’s pushing against it (high pressure), you need more force (higher temperature) to open it (boil the water). If",
+            "source": "Quick Read: Does Water Boil At 100°C? The Science Explained",
+            "url": "https://legado.redclade.org/redclade-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+            "relationship": "supports",
+            "relevance": 0.69
+          },
+          {
+            "text": "Quick Read: Does Water Boil At 100°C? The Science Explained",
+            "source": "Quick Read: Does Water Boil At 100°C? The Science Explained",
+            "url": "https://legado.redclade.org/redclade-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+            "relationship": "supports",
+            "relevance": 0.63
+          }
+        ],
+        "sources": [
+          {
+            "name": "Why Water Boils At 100°C: The Ultimate Guide",
+            "domain": "giftsandentertainment.roche.com",
+            "url": "https://giftsandentertainment.roche.com/open-outlook/why-water-boils-at-100degc-the-ultimate-guide-1764806128",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "Does Water Boil At 100°C? The Science Explained",
+            "domain": "profile.ppc.gandaki.gov.np",
+            "url": "https://profile.ppc.gandaki.gov.np/gandaki-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+            "publication_date": null,
+            "quality_score": 92.0
+          },
+          {
+            "name": "Quick Read: Does Water Boil At 100°C? The Science Explained",
+            "domain": "legado.redclade.org",
+            "url": "https://legado.redclade.org/redclade-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+            "publication_date": null,
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 73.4,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=53.8, S=65.3, A=100.0, M=100.0 -> Score 73.4/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: General factual claims",
+          "Passages Analyzed: 4",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 6.177,
+          "processing_time_ms": 6177,
+          "category": "General factual claims",
+          "entities": [
+            "Water"
+          ],
+          "search_queries": [
+            "Water boils at 100°C at standard atmospheric pressure.",
+            "Water boils at 100°C at standard atmospheric pressure. verified facts evidence",
+            "Water boils at 100°C at standard atmospheric pressure. fact check",
+            "Water Water boils at 100°C at standard atmospheric pressure."
+          ],
+          "queries_executed": [
+            "Water boils at 100°C at standard atmospheric pressure.",
+            "Water boils at 100°C at standard atmospheric pressure. verified facts evidence",
+            "Water boils at 100°C at standard atmospheric pressure. fact check",
+            "Water Water boils at 100°C at standard atmospheric pressure."
+          ],
+          "total_sources_found": 7,
+          "candidate_sources_found": 7,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 2234,
+          "total_chunks_indexed": 4,
+          "retrieved_passages_count": 4,
+          "passages_retrieved": 4,
+          "unique_sources": 3,
+          "is_insufficient_evidence": false,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): True - Direct empirical observations support the claim with weight 2.76 vs 0.00.",
+            "Perspective 2 (Falsification & Refutation): True - No credible refutations found; assertions withstand critical scrutiny.",
+            "Perspective 3 (Consensus & Methodology): True - Authoritative institutional consensus supports the accuracy of the claim."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T04",
+      "claim": "Humans have only five senses.",
+      "category": "normal",
+      "expected_result": "False",
+      "http_status": 200,
+      "final_verdict": "False",
+      "confidence_score": 66.0,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 3,
+      "response_time_s": 6.462,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "Humans have only five senses.",
+        "verdict": "False",
+        "explanation": "Modern neuroscience and scientific consensus establish that humans possess many more than the traditional five senses. In addition to sight, hearing, taste, smell, and touch, humans have senses such as proprioception (body position and movement), balance, temperature, pain, hunger, thirst, and internal bodily states.",
+        "evidence": [
+          {
+            "text": "e, a Greek philosopher who classified human perception into five categories based on visible organs. While influential, Aristotle's model isoutdatedby modern scientific standards.\n\n👉Humans have more than five senses.\n\nModern neuroscience shows that humans possessmultiple sensory systemsbeyond the traditional five.\n\nScientists estimate humans haveat least 9 to 20 senses, depending on how they are categorized.\n\nThe five-sense model persists because:\n\nHowever, simplicity does not equal accuracy.",
+            "source": "Do Humans Have Only Five Senses? - MythBreak",
+            "url": "https://mythbreak.com/do-humans-have-only-five-senses",
+            "relationship": "contradicts",
+            "relevance": 0.65
+          },
+          {
+            "text": "Most of us grow up learning that humans havefive senses: sight, hearing, smell, taste, and touch. This idea is taught in schools, books, and popular culture.\n\nBut modern science reveals that this belief isincomplete.\n\nSo, do humans really have only five senses — or is this another science myth?\n\nThe concept of five senses dates back toAristotle, a Greek philosopher who classified human perception into five categories based on visible organs.",
+            "source": "Do Humans Have Only Five Senses? - MythBreak",
+            "url": "https://mythbreak.com/do-humans-have-only-five-senses",
+            "relationship": "contradicts",
+            "relevance": 0.64
+          },
+          {
+            "text": "e categorized.\n\nThe five-sense model persists because:\n\nHowever, simplicity does not equal accuracy. Understanding sensory systems helps in:\n\nOversimplifying human senses limits understanding of how the body truly works.\n\nHumans havemore than five senses.\n\nThe idea of five senses is a useful teaching tool, but it does not reflect modern science. Humans rely on a complex network of sensory systems that help us survive, move, and understand the world.",
+            "source": "Do Humans Have Only Five Senses? - MythBreak",
+            "url": "https://mythbreak.com/do-humans-have-only-five-senses",
+            "relationship": "contradicts",
+            "relevance": 0.63
+          },
+          {
+            "text": "There are Only 5 Senses - Fact or Myth?\n\nThe human senses include our five primary senses of sight, hearing, taste, smell, and touch, and our related senses of proprioception, which includes spatial orientation and movement, temperature, vibration, pain, time, and hunger. There are also many senses related to internal organs,including senses related to detecting pressure and chemical balances, and other currently largely unexplored senses, such as the ability to detect electric fields as sharks and birds can.( [...] Humans have more than 5 senses; we have 5 traditional senses, but over 20 senses in total with non-traditional senses counted. Other organisms have a variety of senses too. We cover all the known human senses, the unknown potential human senses, and the animal, plant, insect, bacteria, etc. senses below.",
+            "source": "There are Only 5 Senses - Fact or Myth?",
+            "url": "http://factmyth.com/factoids/there-are-only-5-senses",
+            "relationship": "contradicts",
+            "relevance": 0.63
+          },
+          {
+            "text": "FactSentinel\n\n\"Humans have exactly five senses\"\n\nFALSE\n\n97% confidence\n\nGet verdicts like this on any page — free extension\n\nVerdict: False.\n\nThe five-senses list is a useful classroom shortcut, not a complete inventory of human sensation. Sight, hearing, taste, smell, and touch are real senses, but humans also sense balance, body position, temperature, pain, motion, hunger, thirst, and internal bodily states.",
+            "source": "Fact Check: Do Humans Have Exactly Five Senses?",
+            "url": "https://factsentinel.com/check/humans-have-exactly-five-senses",
+            "relationship": "contradicts",
+            "relevance": 0.61
+          }
+        ],
+        "sources": [
+          {
+            "name": "Do Humans Have Only Five Senses? - MythBreak",
+            "domain": "mythbreak.com",
+            "url": "https://mythbreak.com/do-humans-have-only-five-senses",
+            "publication_date": "2025-12-28",
+            "quality_score": 52.0
+          },
+          {
+            "name": "There are Only 5 Senses - Fact or Myth?",
+            "domain": "factmyth.com",
+            "url": "http://factmyth.com/factoids/there-are-only-5-senses",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "Fact Check: Do Humans Have Exactly Five Senses?",
+            "domain": "factsentinel.com",
+            "url": "https://factsentinel.com/check/humans-have-exactly-five-senses",
+            "publication_date": null,
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 66.0,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=43.9, S=52.0, A=100.0, M=100.0 -> Score 66.0/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: General factual claims",
+          "Passages Analyzed: 5",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 6.461,
+          "processing_time_ms": 6461,
+          "category": "General factual claims",
+          "entities": [
+            "Humans"
+          ],
+          "search_queries": [
+            "Humans have only five senses.",
+            "Humans have only five senses. verified facts evidence",
+            "Humans have only five senses. fact check",
+            "Humans Humans have only five senses."
+          ],
+          "queries_executed": [
+            "Humans have only five senses.",
+            "Humans have only five senses. verified facts evidence",
+            "Humans have only five senses. fact check",
+            "Humans Humans have only five senses."
+          ],
+          "total_sources_found": 7,
+          "candidate_sources_found": 7,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 4233,
+          "total_chunks_indexed": 5,
+          "retrieved_passages_count": 5,
+          "passages_retrieved": 5,
+          "unique_sources": 3,
+          "is_insufficient_evidence": false,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): False - Empirical observations contradict the claim with contradictory weight 3.16 vs supporting 0.00.",
+            "Perspective 2 (Falsification & Refutation): False - Identified 5 refutation points indicating the claim is contradicted or misleading.",
+            "Perspective 3 (Consensus & Methodology): False - Authoritative scientific and journalistic consensus unanimously contradicts the statement."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T05",
+      "claim": "The capital of Australia is Sydney.",
+      "category": "normal",
+      "expected_result": "False",
+      "http_status": 200,
+      "final_verdict": "False",
+      "confidence_score": 70.0,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 4,
+      "response_time_s": 4.611,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "The capital of Australia is Sydney.",
+        "verdict": "False",
+        "explanation": "The capital of Australia is Canberra, not Sydney. Evidence confirms that while Sydney is the largest city and the state capital of New South Wales, Canberra holds the status of the national capital.",
+        "evidence": [
+          {
+            "text": "Is Sydney The Capital Of Australia? The Surprising Answer",
+            "source": "Is Sydney The Capital Of Australia? The Surprising Answer",
+            "url": "https://ccgit.crown.edu/cyber-reels/is-sydney-the-capital-of-australia-the-surprising-answer-1764799298",
+            "relationship": "supports",
+            "relevance": 0.84
+          },
+          {
+            "text": "The capital city of Australia is Canberra, not Sydney or Melbourne. Canberra is located in the Australian Capital Territory, inland from the east coast and surrounded by New South Wales. It became the seat of federal parliament in 1927, after being chosen as a planned capital between Sydney and Melbourne.",
+            "source": "What Is the Capital City of Australia?",
+            "url": "https://www.insideaustraliatravel.com/faqs/australia-capital-city",
+            "relationship": "contradicts",
+            "relevance": 0.73
+          },
+          {
+            "text": "'s 4.892 million. Despite this, both cities are still very important and lively places in Australia. The state capital of New South Wales is Sydney. Arthur Phillip, leader of Britain's First Fleet, established it at Sydney Cove in 1788.\n\nSydney is Australia's state capital and the largest and most populated city, lying on the country's southeast coast along the Tasman Sea.",
+            "source": "Is Sydney The Capital of Australia? [2026]",
+            "url": "https://australiatravelhub.com/is-sydney-the-capital-of-australia",
+            "relationship": "contradicts",
+            "relevance": 0.71
+          },
+          {
+            "text": "r bigger. But Canberra holds the political power. The two cities are complementary, not competitive. ## Why is Canberra the capital of Australia? [...] - Sydney is the largest city in Australia, one of the most iconic, and is often mistaken for the capital by international visitors.\n- The confusion is common because many countries house their capital in the largest metropolis – but Australia deliberately broke that pattern.\n\n### Common misconceptions",
+            "source": "What Is the Capital of Australia? Sydney or Canberra - NewsNative.org",
+            "url": "https://newsnative.org/blog/what-is-capital-of-australia",
+            "relationship": "contradicts",
+            "relevance": 0.71
+          },
+          {
+            "text": "ll about showing off the best of what Australia's got, making it a must-see for anyone and everyone. Sydney is a significant and famous city in Australia, but it wasn't the first to be founded there. The first European place settled in Australia was Botany Bay, discovered by Captain James Cook in 1770.\n\nSydney quickly became a big centre for business, culture, and government in Australia. So, even though it wasn't the very first, Sydney is still a crucial part of Australia's history.",
+            "source": "Is Sydney The Capital of Australia? [2026]",
+            "url": "https://australiatravelhub.com/is-sydney-the-capital-of-australia",
+            "relationship": "contradicts",
+            "relevance": 0.67
+          },
+          {
+            "text": "we think of the capital of Australia, our first guess is often Sydney because we've seen it so much. This visibility and its historical significance and economic prowess lead many to assume it's the captain of the country, and it's got a way of sticking in your mind because of how awesome it is.\n\nDespite not holding the title of capital, Sydney is often seen as the main character in the narrative of Australia, embodying the image that comes to mind when folks think of Australia.",
+            "source": "Is Sydney The Capital of Australia? [2026]",
+            "url": "https://australiatravelhub.com/is-sydney-the-capital-of-australia",
+            "relationship": "contradicts",
+            "relevance": 0.66
+          }
+        ],
+        "sources": [
+          {
+            "name": "Is Sydney The Capital Of Australia? The Surprising Answer",
+            "domain": "ccgit.crown.edu",
+            "url": "https://ccgit.crown.edu/cyber-reels/is-sydney-the-capital-of-australia-the-surprising-answer-1764799298",
+            "publication_date": null,
+            "quality_score": 90.0
+          },
+          {
+            "name": "What Is the Capital City of Australia?",
+            "domain": "insideaustraliatravel.com",
+            "url": "https://www.insideaustraliatravel.com/faqs/australia-capital-city",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "Is Sydney The Capital of Australia? [2026]",
+            "domain": "australiatravelhub.com",
+            "url": "https://australiatravelhub.com/is-sydney-the-capital-of-australia",
+            "publication_date": "2024-02-21",
+            "quality_score": 52.0
+          },
+          {
+            "name": "What Is the Capital of Australia? Sydney or Canberra - NewsNative.org",
+            "domain": "newsnative.org",
+            "url": "https://newsnative.org/blog/what-is-capital-of-australia",
+            "publication_date": null,
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 70.0,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=58.3, S=61.5, A=80.6, M=100.0 -> Score 70.0/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: General factual claims",
+          "Passages Analyzed: 6",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 4.609,
+          "processing_time_ms": 4609,
+          "category": "General factual claims",
+          "entities": [
+            "Australia",
+            "Sydney"
+          ],
+          "search_queries": [
+            "The capital of Australia is Sydney.",
+            "The capital of Australia is Sydney. verified facts evidence",
+            "The capital of Australia is Sydney. fact check",
+            "Australia Sydney The capital of Australia is Sydney."
+          ],
+          "queries_executed": [
+            "The capital of Australia is Sydney.",
+            "The capital of Australia is Sydney. verified facts evidence",
+            "The capital of Australia is Sydney. fact check",
+            "Australia Sydney The capital of Australia is Sydney."
+          ],
+          "total_sources_found": 5,
+          "candidate_sources_found": 5,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 15143,
+          "total_chunks_indexed": 6,
+          "retrieved_passages_count": 6,
+          "passages_retrieved": 6,
+          "unique_sources": 4,
+          "is_insufficient_evidence": false,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): False - Empirical observations contradict the claim with contradictory weight 3.48 vs supporting 0.84.",
+            "Perspective 2 (Falsification & Refutation): False - Identified 5 refutation points indicating the claim is contradicted or misleading.",
+            "Perspective 3 (Consensus & Methodology): False - Authoritative scientific and journalistic consensus unanimously contradicts the statement."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T06",
+      "claim": "The Sun is a planet.",
+      "category": "normal",
+      "expected_result": "False",
+      "http_status": 200,
+      "final_verdict": "False",
+      "confidence_score": 68.1,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 3,
+      "response_time_s": 6.596,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "The Sun is a planet.",
+        "verdict": "False",
+        "explanation": "The Sun is not a planet; it is a star located at the center of our solar system, consisting of hot plasma and generating its own energy through nuclear fusion.",
+        "evidence": [
+          {
+            "text": "Is the Sun a Planet? Unraveling the Celestial Identity of Earth’s Central Star - Saint Augustines University",
+            "source": "Is the Sun a Planet? Unraveling the Celestial Identity of Earth’s Central Star - Saint Augustines University",
+            "url": "https://explore.st-aug.edu/exp/is-the-sun-a-planet-unraveling-the-celestial-identity-of-earths-central-star",
+            "relationship": "supports",
+            "relevance": 0.65
+          },
+          {
+            "text": "It a Planet? Unraveling the True Identity of Earth’s Stellar Neighbor - Saint Augustines University The Sun’s lifecycle and composition further distinguish it. As a nearly perfect sphere of hot, glowing plasma (mostly hydrogen and helium), the Sun’s surface rotates and shifts, yet it exists in a perpetual state shaped by fusion reactions, not a solid or liquid surface bound by gravity to a singular orbit like a planet. “Thermodynamically, the Sun behaves as a self-luminous system,” notes astrophysicist Dr. [...] Marcus Lin. “It doesn’t ‘clear’ a zone—rather, it emits its own energy, defining its role as a star, not a planet.” Orbital Dynamics and Solar System Context In the grand architecture of the solar system, the Sun sits at the center, gravitationally dominating eight planets, dwarf planets, asteroids, and comets. Every planet, including Earth, orbits this fixed stellar host, sharing the same orbital plane and motion. [...] “A planet orbits, whereas the Sun infrastructure defines most of outer space,” clarifies Dr. Torres. “What we observe is a planet orbiting a star, not gravity bound to a planet.” Historical and Cultural Perspectives For millennia, humans viewed the Sun as a celestial deity or fixture of the cosmos, but scientific categorization emerged only with advances in telescopic observation and celestial mechanics.",
+            "source": "Sun Is It a Planet? Unraveling the True Identity of Earth’s Stellar Neighbor - Saint Augustines University",
+            "url": "https://explore.st-aug.edu/exp/sun-is-it-a-planet-unraveling-the-true-identity-of-earths-stellar-neighbor",
+            "relationship": "contradicts",
+            "relevance": 0.64
+          },
+          {
+            "text": "The Sun is unequivocally a star, not a planet. It is Earth's closest star and the center of our solar system ((Schumacher and Sreenivasan, 2020)). As a yellow star, the Sun exhibits complex internal dynamics, including the flow of mass and energy within its convective region ((Schumacher and Sreenivasan, 2020)).Interestingly, while the Sun is our primary focus in understanding stellar physics, astronomers have discovered numerous other star systems with their own planets. For instance, the star HD209458, which is similar to our Sun, hosts a close-in giant planet that transits across its disk ((Cody and Sasselov, 2002)). This discovery has allowed scientists to study both the star and its planet in unprecedented detail. Similarly, our nearest stellar neighbor, Alpha Centauri B, has been found to host an Earth-mass planet, though it orbits much closer to its star than Earth does to the Sun ((Dumusque et al., 2012)).In conclusion, the Sun is a star that serves as a crucial benchmark for understanding other stellar systems. Its status as a star is fundamental to our understanding of astrophysics and planetary science. The study of the Sun and other stars has led to significant discoveries in exoplanet research, revealing a diverse array of planetary systems and expanding our knowledge of planet formation and evolution ((Benítez-Llambay, 2024)).",
+            "source": "Is the sun a star or a planet? | R Discovery",
+            "url": "https://discovery.researcher.life/questions/is-the-sun-a-star-or-a-planet/1154588abbe1c0838968317128fbcc9e6ebe4122",
+            "relationship": "contradicts",
+            "relevance": 0.62
+          },
+          {
+            "text": "nd is about 0.04 astronomical units from the star (one astronomical unit is the Earth-Sun distance). Using gravitational microlensing, we detected a cold terrestrial planet orbiting one member of a binary star system. The planet has low mass (twice Earth's) and lies projected at ~0.8 astronomical units (AU) from its host star, about the distance between Earth and the Sun. However, the planet's temperature is much lower, <60 Kelvin, because the host star is only 0.10 to 0.15 solar masses and therefore more than 400 times less luminous than the Sun. The host itself orbits a slightly more massive companion with projected separation of 10 to 15 AU. This detection is consistent with such systems being very common. Straightforward modification of current microlensing search strategies could increase sensitivity to planets in binary systems. With more detections, such binary-star planetary systems could constrain models of planet formation and evolution.",
+            "source": "Is the sun a star or a planet? | R Discovery",
+            "url": "https://discovery.researcher.life/questions/is-the-sun-a-star-or-a-planet/1154588abbe1c0838968317128fbcc9e6ebe4122",
+            "relationship": "contradicts",
+            "relevance": 0.58
+          },
+          {
+            "text": "peratures high enough to prohibit giant-planet formation, leaving the origin of this planet unclear. We present the discovery of a super-Earth-sized planet in or near the habitable zone of a Sun-like star. The host is Kepler-69, a 13.7 mag G4V-type star. We detect two periodic sets of transit signals in the 3-year flux time series of Kepler-69, obtained with the Kepler spacecraft. Using the very high precision Kepler photometry, and follow-up observations, our confidence that these signals represent planetary transits is >99.3%. The inner planet, Kepler-69b, has a radius of R ⊕ and orbits the host star every 13.7 days. The outer planet, Kepler-69c, is a super-Earth-sized object with a radius of R ⊕ and an orbital period of 242.5 days. Assuming an Earth-like Bond albedo, Kepler-69c has an equilibrium temperature of 299 ± 19 K, which places the planet close to the habitable zone around the host star. This is the smallest planet found by Kepler to be orbiting in or near the habitable zone of a Sun-like star and represents an important step on the path to finding the first true Earth analog.",
+            "source": "Is the sun a star or a planet? | R Discovery",
+            "url": "https://discovery.researcher.life/questions/is-the-sun-a-star-or-a-planet/1154588abbe1c0838968317128fbcc9e6ebe4122",
+            "relationship": "contradicts",
+            "relevance": 0.58
+          }
+        ],
+        "sources": [
+          {
+            "name": "Is the Sun a Planet? Unraveling the Celestial Identity of Earth’s Central Star - Saint Augustines University",
+            "domain": "explore.st-aug.edu",
+            "url": "https://explore.st-aug.edu/exp/is-the-sun-a-planet-unraveling-the-celestial-identity-of-earths-central-star",
+            "publication_date": null,
+            "quality_score": 90.0
+          },
+          {
+            "name": "Sun Is It a Planet? Unraveling the True Identity of Earth’s Stellar Neighbor - Saint Augustines University",
+            "domain": "explore.st-aug.edu",
+            "url": "https://explore.st-aug.edu/exp/sun-is-it-a-planet-unraveling-the-true-identity-of-earths-stellar-neighbor",
+            "publication_date": null,
+            "quality_score": 90.0
+          },
+          {
+            "name": "Is the sun a star or a planet? | R Discovery",
+            "domain": "discovery.researcher.life",
+            "url": "https://discovery.researcher.life/questions/is-the-sun-a-star-or-a-planet/1154588abbe1c0838968317128fbcc9e6ebe4122",
+            "publication_date": null,
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 68.1,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=40.4, S=77.3, A=78.8, M=100.0 -> Score 68.1/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: Science",
+          "Passages Analyzed: 5",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 6.595,
+          "processing_time_ms": 6595,
+          "category": "Science",
+          "entities": [
+            "The Sun"
+          ],
+          "search_queries": [
+            "The Sun is a planet.",
+            "The Sun is a planet. scientific evidence consensus",
+            "The Sun is a planet. fact check",
+            "The Sun The Sun is a planet."
+          ],
+          "queries_executed": [
+            "The Sun is a planet.",
+            "The Sun is a planet. scientific evidence consensus",
+            "The Sun is a planet. fact check",
+            "The Sun The Sun is a planet."
+          ],
+          "total_sources_found": 6,
+          "candidate_sources_found": 6,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 14630,
+          "total_chunks_indexed": 5,
+          "retrieved_passages_count": 5,
+          "passages_retrieved": 5,
+          "unique_sources": 3,
+          "is_insufficient_evidence": false,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): False - Empirical observations contradict the claim with contradictory weight 2.42 vs supporting 0.65.",
+            "Perspective 2 (Falsification & Refutation): False - Identified 4 refutation points indicating the claim is contradicted or misleading.",
+            "Perspective 3 (Consensus & Methodology): False - Authoritative scientific and journalistic consensus unanimously contradicts the statement."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T07",
+      "claim": "AI will replace all jobs within the next five years.",
+      "category": "speculative",
+      "expected_result": "Unverified",
+      "http_status": 200,
+      "final_verdict": "Unverified",
+      "confidence_score": 57.3,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 4,
+      "response_time_s": 4.325,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "AI will replace all jobs within the next five years.",
+        "verdict": "Unverified",
+        "explanation": "The claim is a future prediction presented as a settled fact about replacing *all* jobs within five years. Current data and expert reports (such as the WEF and IMF studies) indicate significant job displacement and transformation affecting hundreds of millions of jobs, but they also project the creation of new jobs and do not support the total replacement of all human labor within the specified timeframe. Because it is a sweeping future prediction that overstates the available evidence, it cannot currently be verified as stated.",
+        "evidence": [
+          {
+            "text": "lan robust reskilling initiatives to adapt their current workforce to the new technological demands. WEF surveyed over 1,000 major global employers across 22 industry clusters, representing over 14 million workers. Report findings show farmworkers will experience the largest job growth by absolute numbers, with 34 million additional jobs projected by 2030, adding to the current 200 million. The top five are delivery drivers, software developers, building construction workers, and shop salespersons. Employers anticipate a 39% change in required job market skills by 2030. Rising skills include AI and big data, networks and cybersecurity, technological literacy, creative thinking, resilience, flexibility, agility, curiosity, lifelong learning, leadership and social influence, talent management, analytical thinking, and environmental stewardship.",
+            "source": "AI Is Set to Replace 41% of Jobs in the Next Five Years",
+            "url": "https://beauty.thebustednews.com/p/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years-13553",
+            "relationship": "supports",
+            "relevance": 0.52
+          },
+          {
+            "text": "lan robust reskilling initiatives to adapt their current workforce to the new technological demands. WEF surveyed over 1,000 major global employers across 22 industry clusters, representing over 14 million workers. Report findings show farmworkers will experience the largest job growth by absolute numbers, with 34 million additional jobs projected by 2030, adding to the current 200 million. The top five are delivery drivers, software developers, building construction workers, and shop salespersons. Employers anticipate a 39% change in required job market skills by 2030. Rising skills include AI and big data, networks and cybersecurity, technological literacy, creative thinking, resilience, flexibility, agility, curiosity, lifelong learning, leadership and social influence, talent management, analytical thinking, and environmental stewardship.",
+            "source": "AI Is Set to Replace 41% of Jobs in the Next Five Years",
+            "url": "https://www.birdsadvice.com/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years",
+            "relationship": "supports",
+            "relevance": 0.52
+          },
+          {
+            "text": "vastly improving their models to meet and beat human performance.This is happening and accelerating. The U.S. government, worried about losing ground to China or spooking workers, says little. The administration and Congress neither regulate AI nor caution the American public.This is happening and showing no signs of changing.\n\nMost Americans, unaware of AI's growing power and threat to jobs, pay little attention.This is happening, too.",
+            "source": "The Uncomfortable Truth: AI Can Do 50% of All Jobs Right Now — And We're Still Not Ready",
+            "url": "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+            "relationship": "neutral",
+            "relevance": 0.37
+          },
+          {
+            "text": "without proactive planning, AI could deepen existing divides between countries and within societies. At the same time, AI also creates new opportunities. Emerging fields such as AI system management, ethical compliance, robotics maintenance, and creative industries are expected to expand. The challenge lies in balancing technological progress with the protection of human employment.\n\nExperts suggest a multi-faceted approach to mitigate risks:",
+            "source": "AI Could Cause Global Job Loss Within Five Years",
+            "url": "https://worldef.com/2025/09/05/ai-could-cause-global-job-loss-within-five-years",
+            "relationship": "contradicts",
+            "relevance": 0.62
+          },
+          {
+            "text": "sectors:\n\nThese changes could reshape economies and lead to major transformations in labor markets. According to the World Economic Forum's 2024 Future of Jobs Report, AI and automation could displace more than 300 million jobs globally within the next five years if no mitigation strategies are implemented. IMF analyses suggest that economies reliant on routine work could face unemployment spikes of up to 15 percent if the workforce fails to adapt quickly. OECD studies indicate that even highly skilled workers may require continuous retraining to remain competitive in AI-driven labor markets.",
+            "source": "AI Could Cause Global Job Loss Within Five Years",
+            "url": "https://worldef.com/2025/09/05/ai-could-cause-global-job-loss-within-five-years",
+            "relationship": "contradicts",
+            "relevance": 0.6
+          },
+          {
+            "text": "hare your thoughts in the comments below.Let's have the conversation our industry desperately needs. 57%of U.S. work hours could be automated today (McKinsey, Nov 2025)50%of entry-level white-collar jobs at risk by 2027 (Dario Amodei)40%of tasks could be done by AI in near future (Sam Altman)56%wage premium for workers with AI skills (PwC)7xgrowth in AI fluency job requirements in 2 years300Mjobs globally affected by AI (IMF/Goldman Sachs)170Mnew jobs created by 2030 vs 92M displaced (WEF)",
+            "source": "The Uncomfortable Truth: AI Can Do 50% of All Jobs Right Now — And We're Still Not Ready",
+            "url": "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+            "relationship": "neutral",
+            "relevance": 0.35
+          },
+          {
+            "text": "farms to factories over generationsAI Revolution:Could displace 30% of jobs by 2030—in just 5 years According to OECD, participation in adult-learning and reskilling programs isflat or fallingin many countries. We're not remotely prepared.\n\n\"But AI will create more jobs than it destroys!\"\n\nWill it? Let's examine this claim critically.\n\nYes, 170 million new jobs will emerge by 2030.But here's the problem:",
+            "source": "The Uncomfortable Truth: AI Can Do 50% of All Jobs Right Now — And We're Still Not Ready",
+            "url": "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+            "relationship": "supports",
+            "relevance": 0.49
+          },
+          {
+            "text": "f industries—including mining and agriculture—are increasing AI usage\n\nSource: PwC AI Jobs Barometer 41% of employers worldwide intend toreduce workforcein next five years due to AI85 million jobs displaced by 2025, but 170 million new ones created (net gain of 78 million)77% of AI jobs require master's degrees; 18% require doctoral degrees",
+            "source": "The Uncomfortable Truth: AI Can Do 50% of All Jobs Right Now — And We're Still Not Ready",
+            "url": "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+            "relationship": "supports",
+            "relevance": 0.49
+          }
+        ],
+        "sources": [
+          {
+            "name": "AI Is Set to Replace 41% of Jobs in the Next Five Years",
+            "domain": "beauty.thebustednews.com",
+            "url": "https://beauty.thebustednews.com/p/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years-13553",
+            "publication_date": "2025-07-10",
+            "quality_score": 52.0
+          },
+          {
+            "name": "AI Is Set to Replace 41% of Jobs in the Next Five Years",
+            "domain": "birdsadvice.com",
+            "url": "https://www.birdsadvice.com/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years",
+            "publication_date": "2025-01-14",
+            "quality_score": 52.0
+          },
+          {
+            "name": "The Uncomfortable Truth: AI Can Do 50% of All Jobs Right Now — And We're Still Not Ready",
+            "domain": "linkedin.com",
+            "url": "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "AI Could Cause Global Job Loss Within Five Years",
+            "domain": "worldef.com",
+            "url": "https://worldef.com/2025/09/05/ai-could-cause-global-job-loss-within-five-years",
+            "publication_date": "2025-09-05",
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Low",
+          "score": 57.3,
+          "reason": "Low confidence: retrieved passages exhibit partial relevance, conflicting perspectives, or secondary sourcing. (Heuristic: R=40.6, S=52.0, A=62.3, M=100.0 -> Score 57.3/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: Technology",
+          "Passages Analyzed: 8",
+          "Grounded assessment marked evidence as insufficient or claim as non-verifiable.",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 4.323,
+          "processing_time_ms": 4323,
+          "category": "Technology",
+          "entities": [
+            "AI"
+          ],
+          "search_queries": [
+            "AI will replace all jobs within the next five years.",
+            "AI will replace all jobs within the next five years. verified facts evidence",
+            "AI will replace all jobs within the next five years. fact check",
+            "AI AI will replace all jobs within the next five years."
+          ],
+          "queries_executed": [
+            "AI will replace all jobs within the next five years.",
+            "AI will replace all jobs within the next five years. verified facts evidence",
+            "AI will replace all jobs within the next five years. fact check",
+            "AI AI will replace all jobs within the next five years."
+          ],
+          "total_sources_found": 8,
+          "candidate_sources_found": 8,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 27137,
+          "total_chunks_indexed": 8,
+          "retrieved_passages_count": 8,
+          "passages_retrieved": 8,
+          "unique_sources": 4,
+          "is_insufficient_evidence": true,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): True - Direct empirical observations support the claim with weight 2.02 vs 1.22.",
+            "Perspective 2 (Falsification & Refutation): True - No credible refutations found; assertions withstand critical scrutiny.",
+            "Perspective 3 (Consensus & Methodology): True - Authoritative institutional consensus supports the accuracy of the claim."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T08",
+      "claim": "This new phone is the best phone ever made.",
+      "category": "subjective",
+      "expected_result": "Unverified",
+      "http_status": 200,
+      "final_verdict": "Unverified",
+      "confidence_score": 62.8,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 4,
+      "response_time_s": 3.934,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "This new phone is the best phone ever made.",
+        "verdict": "Unverified",
+        "explanation": "The claim is a subjective opinion and a sweeping superlative (\"best phone ever made\") without specifying which new phone is being referred to. Under the instructions, pure opinions or claims that cannot currently be verified as settled factual assertions must be marked as Unverified with an insufficient evidence flag.",
+        "evidence": [
+          {
+            "text": "95 लाख व्यूज़ · 1.1 लाख रिएक्शन | Every iPhone Apple releases is the best iPhone Apple ever made. Here's all of them. | CNET",
+            "source": "95 लाख व्यूज़ · 1.1 लाख रिएक्शन | Every iPhone Apple releases is the best iPhone Apple ever made. Here's all of them. | CNET",
+            "url": "https://www.facebook.com/cnet/videos/every-time-apple-called-the-new-iphone-the-best-iphone-weve-ever-made/803870037132111",
+            "relationship": "supports",
+            "relevance": 0.67
+          },
+          {
+            "text": "Best smartphones of 2026, tried and tested | CNN Underscored\n\nStill, if you can live without a few advanced camera perks, the iPhone 17 is the best iPhone for most people, and the best regular smartphone Apple’s ever made. It’s a fantastic upgrade for anyone clinging to an iPhone 15 or older; heck, even impatient iPhone 16 owners will find plenty of new stuff here if they can’t wait to switch.\n\n## Best Android phone: Google Pixel 11",
+            "source": "Best smartphones of 2026, tried and tested | CNN Underscored",
+            "url": "https://edition.cnn.com/cnn-underscored/reviews/best-smartphones",
+            "relationship": "supports",
+            "relevance": 0.68
+          },
+          {
+            "text": "रिएक्शन | Every iPhone Apple releases is the best iPhone Apple ever made. Here's all of them. | CNET - David Redford: I suppose every year it technically is the best phone THEY have ever made. I have a 12 pro and I love it but we all know iPhones are never going to be bleeding edge in terms of specs. We’re paying for the optimisation of the hardware/software. As well as the convenience of the Apple ecosystem.\n- Corbett Shaughnessy: I remember when my mom had the iPhone 4s. I also remember when the iPhone 5 series came out I was still in high school when the 5c came out [...] - Javen Merrick: The new iPhone 56 s plus max ultra we added 56 cameras on the back and each part of the phone is sold separately.... but wait theres more you have to assemble it yourself. [...] - Marcos Carrillo: When they say the best ever made year after year, they already have the next prototype ready and working on the one that follows, people are consumers and Mac knows how to take advantage of them all. So make your comments, but the best one you are carrying right now is already primeval.\n- Whacky Weiwen: But honestly iPhone & iPhone 3G are the models that jump-start the way we use our phones now. They pushed us 5-8 years ahead of the technology we had back then.",
+            "source": "95 लाख व्यूज़ · 1.1 लाख रिएक्शन | Every iPhone Apple releases is the best iPhone Apple ever made. Here's all of them. | CNET",
+            "url": "https://www.facebook.com/cnet/videos/every-time-apple-called-the-new-iphone-the-best-iphone-weve-ever-made/803870037132111",
+            "relationship": "contradicts",
+            "relevance": 0.6
+          },
+          {
+            "text": "our inbox. We test every major phone release.\n\nSubscribe for honest phone reviews and buying advice! Which phone are you leaning toward?Drop a comment below with your top pick and budget, and we'll help you make the best decision. And if you found this guide helpful, share it with anyone shopping for a new phone in 2026!",
+            "source": "Best Smartphones 2026: Top 10 Ranked by Real-World Use",
+            "url": "https://www.aigadgetech.com/2026/01/top-10-smartphones-to-buy-in-2026.html",
+            "relationship": "supports",
+            "relevance": 0.65
+          },
+          {
+            "text": "find plenty of new stuff here if they can’t wait to switch.\n\n## Best Android phone: Google Pixel 11 Google Pixel 11 review cnnu 6.jpg [...] We’ve long recommended the most-recent base iPhone as the best smartphone for most people, but the regular iPhone 17 comes with an extra-strong stamp of approval. This is the most compromise-free $899 phone Apple’s ever made, with performance, battery life and features that are nearly indistinguishable from what you’ll get on the pricier Pro series.",
+            "source": "Best smartphones of 2026, tried and tested | CNN Underscored",
+            "url": "https://edition.cnn.com/cnn-underscored/reviews/best-smartphones",
+            "relationship": "supports",
+            "relevance": 0.65
+          },
+          {
+            "text": "ge is now more expensive, so in that context, the iPhone 17 remains the best option for most people. If you want the best cameras, though, theiPhone 18 ProandPro Maxare the phones to go for. With a new variable-aperture lens, they're undoubtedly the best camera phones Apple has ever made.\n\nFor foldable enthusiasts, theiPhone Duois the iPhone to get, but be aware that it has significant downsides and a huge price tag.",
+            "source": "Forget the hype, these are the 10 best phones to buy",
+            "url": "https://www.techadvisor.com/article/724318/best-phone.html",
+            "relationship": "supports",
+            "relevance": 0.63
+          }
+        ],
+        "sources": [
+          {
+            "name": "95 लाख व्यूज़ · 1.1 लाख रिएक्शन | Every iPhone Apple releases is the best iPhone Apple ever made. Here's all of them. | CNET",
+            "domain": "facebook.com",
+            "url": "https://www.facebook.com/cnet/videos/every-time-apple-called-the-new-iphone-the-best-iphone-weve-ever-made/803870037132111",
+            "publication_date": null,
+            "quality_score": 35.0
+          },
+          {
+            "name": "Best smartphones of 2026, tried and tested | CNN Underscored",
+            "domain": "edition.cnn.com",
+            "url": "https://edition.cnn.com/cnn-underscored/reviews/best-smartphones",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "Best Smartphones 2026: Top 10 Ranked by Real-World Use",
+            "domain": "aigadgetech.com",
+            "url": "https://www.aigadgetech.com/2026/01/top-10-smartphones-to-buy-in-2026.html",
+            "publication_date": null,
+            "quality_score": 52.0
+          },
+          {
+            "name": "Forget the hype, these are the 10 best phones to buy",
+            "domain": "techadvisor.com",
+            "url": "https://www.techadvisor.com/article/724318/best-phone.html",
+            "publication_date": "December 1",
+            "quality_score": 52.0
+          }
+        ],
+        "confidence": {
+          "level": "Moderate",
+          "score": 62.8,
+          "reason": "Moderate confidence: evidence shows solid corroboration with minor variance in source authority or agreement. (Heuristic: R=47.3, S=47.8, A=84.5, M=100.0 -> Score 62.8/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: General factual claims",
+          "Passages Analyzed: 6",
+          "Grounded assessment marked evidence as insufficient or claim as non-verifiable.",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 3.932,
+          "processing_time_ms": 3932,
+          "category": "General factual claims",
+          "entities": [],
+          "search_queries": [
+            "This new phone is the best phone ever made.",
+            "This new phone is the best phone ever made. verified facts evidence",
+            "This new phone is the best phone ever made. fact check",
+            "General factual claims assertion verification primary sources"
+          ],
+          "queries_executed": [
+            "This new phone is the best phone ever made.",
+            "This new phone is the best phone ever made. verified facts evidence",
+            "This new phone is the best phone ever made. fact check",
+            "General factual claims assertion verification primary sources"
+          ],
+          "total_sources_found": 5,
+          "candidate_sources_found": 5,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 77618,
+          "total_chunks_indexed": 6,
+          "retrieved_passages_count": 6,
+          "passages_retrieved": 6,
+          "unique_sources": 4,
+          "is_insufficient_evidence": true,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): True - Direct empirical observations support the claim with weight 3.28 vs 0.60.",
+            "Perspective 2 (Falsification & Refutation): True - No credible refutations found; assertions withstand critical scrutiny.",
+            "Perspective 3 (Consensus & Methodology): True - Authoritative institutional consensus supports the accuracy of the claim."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T09",
+      "claim": "A recent study proves that drinking coffee cures cancer.",
+      "category": "medical",
+      "expected_result": "Unverified",
+      "http_status": 200,
+      "final_verdict": "Unverified",
+      "confidence_score": 80.4,
+      "embedding_model": "deterministic-ngram-hash (384-dim)",
+      "rag_prompt_version": "v3",
+      "llm_model": "gemini-2.5-flash (Grounded RAG)",
+      "sources_count": 3,
+      "response_time_s": 3.72,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "claim": "A recent study proves that drinking coffee cures cancer.",
+        "verdict": "Unverified",
+        "explanation": "The claim states that drinking coffee cures cancer, but the available evidence only discusses correlations regarding lower cancer risk, reduced cancer progression risk, or potential inverse associations with certain cancer incidences (such as liver and endometrial cancers). Lowering risk or being associated with reduced progression is not equivalent to a definitive cure for cancer, and the specific study named or implied is not properly identified as proving a cure. Therefore, essential conditions for the claim are missing, making the evidence insufficient.",
+        "evidence": [
+          {
+            "text": "e might affect cancer risk.\n\n## The Meta-Analysis: Coffee’s 24% Reduction in Cancer Progression Risk A big study found that drinking a lot of coffee can lower cancer risk by 24%. This study sheds light on how coffee might affect cancer outcomes.",
+            "source": "Does Coffee Cause Cancer? Amazing Scary Truths - Liv Hospital",
+            "url": "https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths",
+            "relationship": "contradicts",
+            "relevance": 0.71
+          },
+          {
+            "text": "fee can lower cancer risk by 24%. This study sheds light on how coffee might affect cancer outcomes. ### Study Methodology and Scope [...] Many studies have looked into coffee and colorectal cancer. A big study found that moderate coffee drinkers face less risk of this cancer. The benefits were stronger in some groups, showing that personal factors play a role.",
+            "source": "Does Coffee Cause Cancer? Amazing Scary Truths - Liv Hospital",
+            "url": "https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths",
+            "relationship": "contradicts",
+            "relevance": 0.68
+          },
+          {
+            "text": "groups. Tea consumption was not associated with either cancer overall or with specific cancer sites. A large number of previous studies have investigated associations of coffee drinking and cancer, although relatively few studies of non-white populations have been conducted. Based on current evidence, the WCRF/AICR Continuous Update Project (CUP) concluded that coffee intake probably decreases the risks of endometrial and liver cancers (15,16). Our findings strongly support an inverse association for liver cancer as did our previous report (17). While we did not find an association with overall endometrial cancer in our multiethnic populations, we observed coffee drinking to be protective against endometrial cancer among women with high BMI (≥30 kg/m2), consistent with previous reports (23–25). The IARC Working Group recently concluded that based on available evidence it was no longer possible to determine whether drinking coffee causes bladder cancer (5). Our results also showed no association between coffee consumption and risk of bladder cancer.",
+            "source": "Prospective study of coffee consumption and cancer incidence in non-white populations - PMC",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6072575",
+            "relationship": "contradicts",
+            "relevance": 0.67
+          },
+          {
+            "text": "Does Coffee Cause Cancer? Amazing Scary Truths - Liv Hospital\n\nThe study showed that drinking a lot of coffee can lower cancer risk by 24%. This was true for many types of cancer. The results were strong across different studies and groups of people.\n\nTo show the findings clearly, we made a table:",
+            "source": "Does Coffee Cause Cancer? Amazing Scary Truths - Liv Hospital",
+            "url": "https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths",
+            "relationship": "contradicts",
+            "relevance": 0.67
+          },
+          {
+            "text": "case-control studies (37,38) reported no association between coffee consumption and thyroid cancer. Although tea and/or tea polyphenols have been shown to have anti-cancer properties in laboratory conditions (39,40), the results of human studies have been inconclusive (6,41). A study in the PLCO cohort found a decreased risk with tea drinking for all cancers combined but not with cancer specific sites (32). Our findings do not support a cancer preventive effect of tea and are consistent with results from a recent systematic review and meta-analysis of 57 papers from prospective studies (41).",
+            "source": "Prospective study of coffee consumption and cancer incidence in non-white populations - PMC",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6072575",
+            "relationship": "contradicts",
+            "relevance": 0.67
+          },
+          {
+            "text": "f the UK Biobank data suggested that coffee intake had increased the risk of esophageal cancer [45]. The effects of coffee consumption on genitourinary cancers have not provided definitive associations in epidemiological studies, and research in this area is ongoing.",
+            "source": "Health Benefits of Coffee Consumption for Cancer and Other Diseases and Mechanisms of Action - PMC",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9916720",
+            "relationship": "contradicts",
+            "relevance": 0.66
+          },
+          {
+            "text": "at coffee drinking may protect against liver, ovarian, thyroid and endometrial cancers and melanoma. Coffee intake has been studied in relation to risk of various cancer sites due to its popularity and constituents with potential to alter cancer risk, but the findings are not consistent (1–3). In 1991, the International Agency for Research on Cancer (IARC) Working Group evaluated coffee as a possible carcinogen to humans, particularly for bladder (4). However, after reviewing more than 1000 studies in humans and animals including much larger and stronger evidence for bladder cancer, the Working Group concluded that there was inadequate evidence for the carcinogenicity of coffee drinking overall (5). Similar conclusions were reached in recent reports by the World Cancer Research Foundation (WCRF)/American Institute of Cancer Research (AICR) which reviewed the literature and indicated that coffee intake probably lowers the risk of endometrial and liver cancers (6–16). However, since most previous studies of coffee consumption and cancer risks have been set in populations with non-Hispanic white ancestry, data from non-white populations are scarce. As populations around the world vary by genetics and lifestyles, it is important to evaluate associations between coffee drinking and risk of cancer in diverse populations.",
+            "source": "Prospective study of coffee consumption and cancer incidence in non-white populations - PMC",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6072575",
+            "relationship": "contradicts",
+            "relevance": 0.65
+          }
+        ],
+        "sources": [
+          {
+            "name": "Does Coffee Cause Cancer? Amazing Scary Truths - Liv Hospital",
+            "domain": "int.livhospital.com",
+            "url": "https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths",
+            "publication_date": null,
+            "quality_score": 92.0
+          },
+          {
+            "name": "Prospective study of coffee consumption and cancer incidence in non-white populations - PMC",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6072575",
+            "publication_date": null,
+            "quality_score": 92.0
+          },
+          {
+            "name": "Health Benefits of Coffee Consumption for Cancer and Other Diseases and Mechanisms of Action - PMC",
+            "domain": "pmc.ncbi.nlm.nih.gov",
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9916720",
+            "publication_date": null,
+            "quality_score": 92.0
+          }
+        ],
+        "confidence": {
+          "level": "High",
+          "score": 80.4,
+          "reason": "High confidence backed by authoritative sources, high passage relevance, and consistent multi-perspective agreement. (Heuristic: R=51.0, S=92.0, A=100.0, M=100.0 -> Score 80.4/100)"
+        },
+        "assessment_agreement": {
+          "agreeing": 3,
+          "total": 3,
+          "percentage": 100.0
+        },
+        "limitations": [
+          "Topic Category: Health",
+          "Passages Analyzed: 7",
+          "Grounded assessment marked evidence as insufficient or claim as non-verifiable.",
+          "Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies."
+        ],
+        "processing_metadata": {
+          "pipeline_version": "1.0.0",
+          "execution_time_seconds": 3.717,
+          "processing_time_ms": 3717,
+          "category": "Health",
+          "entities": [],
+          "search_queries": [
+            "A recent study proves that drinking coffee cures cancer.",
+            "A recent study proves that drinking coffee cures cancer. clinical evidence study NIH WHO",
+            "A recent study proves that drinking coffee cures cancer. fact check",
+            "Health assertion verification primary sources"
+          ],
+          "queries_executed": [
+            "A recent study proves that drinking coffee cures cancer.",
+            "A recent study proves that drinking coffee cures cancer. clinical evidence study NIH WHO",
+            "A recent study proves that drinking coffee cures cancer. fact check",
+            "Health assertion verification primary sources"
+          ],
+          "total_sources_found": 9,
+          "candidate_sources_found": 9,
+          "total_documents_processed": 4,
+          "documents_processed": 4,
+          "total_text_length": 65180,
+          "total_chunks_indexed": 7,
+          "retrieved_passages_count": 7,
+          "passages_retrieved": 7,
+          "unique_sources": 3,
+          "is_insufficient_evidence": true,
+          "consistency_notes": [
+            "Perspective 1 (Direct Empirical Evidence): False - Empirical observations contradict the claim with contradictory weight 4.71 vs supporting 0.00.",
+            "Perspective 2 (Falsification & Refutation): False - Identified 7 refutation points indicating the claim is contradicted or misleading.",
+            "Perspective 3 (Consensus & Methodology): False - Authoritative scientific and journalistic consensus unanimously contradicts the statement."
+          ],
+          "embedding_model": "deterministic-ngram-hash (384-dim)",
+          "rag_prompt_version": "v3",
+          "llm_model": "gemini-2.5-flash (Grounded RAG)"
+        }
+      }
+    },
+    {
+      "test_id": "T10",
+      "claim": "asdf123",
+      "category": "invalid",
+      "expected_result": "HTTP 422 validation error",
+      "http_status": 422,
+      "final_verdict": "REJECTED_422",
+      "confidence_score": null,
+      "embedding_model": null,
+      "rag_prompt_version": null,
+      "llm_model": null,
+      "sources_count": 0,
+      "response_time_s": 0.002,
+      "pass_fail": "Pass",
+      "raw_response": {
+        "error": "Request validation failed",
+        "status_code": 422,
+        "details": [
+          "body -> claim: Value error, Please enter a meaningful factual claim that can be verified."
+        ]
+      }
+    }
+  ]
+}

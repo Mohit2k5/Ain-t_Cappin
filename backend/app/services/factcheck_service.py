@@ -212,8 +212,13 @@ class FactCheckService:
                 "unique_sources": len(sources),
                 "is_insufficient_evidence": rag_assessment.is_insufficient_evidence,
                 "consistency_notes": consistency_result.synthesis_notes,
-                "embedding_model": "all-MiniLM-L6-v2 (384-dim)",
-                "llm_model": "Gemini-2.5-Flash (Grounded RAG)" if settings.GEMINI_API_KEY else "Deterministic Grounded Engine",
+                "embedding_model": (
+                    "deterministic-ngram-hash (384-dim)"
+                    if settings.USE_LIGHTWEIGHT_EMBEDDINGS
+                    else "all-MiniLM-L6-v2 (384-dim)"
+                ),
+                "rag_prompt_version": settings.RAG_PROMPT_VERSION,
+                "llm_model": f"{settings.GEMINI_MODEL} (Grounded RAG)" if settings.GEMINI_API_KEY else "Deterministic Grounded Engine",
             },
         )
 

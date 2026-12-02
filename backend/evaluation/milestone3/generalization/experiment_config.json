@@ -1,0 +1,26 @@
+{
+  "experiment_date_utc": "2026-12-02T06:37:35.770889+00:00",
+  "git_commit": "b5b6d832313797028d86f211b04e6cf9a08d2baf",
+  "gemini_model": "gemini-2.5-flash",
+  "temperature": 0.1,
+  "response_mime_type": "application/json",
+  "requested_embedding_mode": "sentence-transformer",
+  "actual_embedding_mode": "sentence-transformer",
+  "embedding_model": "all-MiniLM-L6-v2",
+  "dataset": "evaluation\\milestone3\\generalization_cases.json",
+  "evidence_file": "evaluation\\milestone3\\generalization\\evidence.json",
+  "prompt_versions": {
+    "v1": {
+      "version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "origin": "Milestone 2 production implementation (rag_service.py)"
+    },
+    "v3": {
+      "version": "v3",
+      "prompt_hash": "d8eab54d5f871a2b",
+      "origin": "Milestone 2 documented refinement (static audit 8/8)"
+    }
+  },
+  "total_claims": 10,
+  "evaluation_script": "scripts/evaluate_prompts.py"
+}

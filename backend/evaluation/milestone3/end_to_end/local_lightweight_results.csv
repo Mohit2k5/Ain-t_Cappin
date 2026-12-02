@@ -1,0 +1,11 @@
+test_id,claim,category,expected_result,http_status,final_verdict,confidence_score,embedding_model,rag_prompt_version,llm_model,sources_count,response_time_s,pass_fail
+T01,The Earth revolves around the Sun.,normal,True,200,True,73.0,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),2,6.43,Pass
+T02,The Great Wall of China is visible from the Moon with the naked eye.,normal,False,200,False,62.8,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),4,4.091,Pass
+T03,Water boils at 100°C at standard atmospheric pressure.,normal,True,200,True,73.4,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),3,6.178,Pass
+T04,Humans have only five senses.,normal,False,200,False,66.0,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),3,6.462,Pass
+T05,The capital of Australia is Sydney.,normal,False,200,False,70.0,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),4,4.611,Pass
+T06,The Sun is a planet.,normal,False,200,False,68.1,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),3,6.596,Pass
+T07,AI will replace all jobs within the next five years.,speculative,Unverified,200,Unverified,57.3,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),4,4.325,Pass
+T08,This new phone is the best phone ever made.,subjective,Unverified,200,Unverified,62.8,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),4,3.934,Pass
+T09,A recent study proves that drinking coffee cures cancer.,medical,Unverified,200,Unverified,80.4,deterministic-ngram-hash (384-dim),v3,gemini-2.5-flash (Grounded RAG),3,3.72,Pass
+T10,asdf123,invalid,HTTP 422 validation error,422,REJECTED_422,,,,,0,0.002,Pass

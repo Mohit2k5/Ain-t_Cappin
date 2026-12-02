@@ -44,6 +44,14 @@ class Settings(BaseModel):
         default_factory=lambda: os.getenv("USE_LIGHTWEIGHT_EMBEDDINGS", "true").lower() in ("true", "1", "yes")
     )
 
+    # Prompt & Model Configuration
+    RAG_PROMPT_VERSION: str = Field(
+        default_factory=lambda: os.getenv("RAG_PROMPT_VERSION", "v3").strip().lower()
+    )
+    GEMINI_MODEL: str = Field(
+        default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-2.5-flash").strip()
+    )
+
     # Claim Constraints
     MIN_CLAIM_LENGTH: int = 3
     MAX_CLAIM_LENGTH: int = 1000

@@ -1,0 +1,630 @@
+{
+  "prompt_version": "v1",
+  "prompt_hash": "3435c7877693d276",
+  "model": "gemini-2.5-flash",
+  "updated_at_utc": "2026-12-02T06:33:58.247310+00:00",
+  "results": [
+    {
+      "test_id": "T01",
+      "claim": "The Earth revolves around the Sun.",
+      "category": "normal",
+      "expected_verdict": "True",
+      "context_hash": "b3fddef996fdcbbe",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "True",
+      "reasoning": "The provided evidence passages explicitly and consistently state that the Earth revolves around the Sun. For instance, Passage 3 notes that 'The Earth revolves around the Sun' is a known fact, and Passage 1 confirms that 'The Earth also revolves around the Sun once every 365.24 days.'",
+      "supporting_citations": [
+        "https://www.buffalorifles.org?p=11907",
+        "https://iere.org/how-the-earth-rotates-and-revolves-around-the-sun",
+        "https://consensus.app/questions/earths-revolution-around-the-sun"
+      ],
+      "contradictory_citations": [],
+      "is_insufficient_evidence": false,
+      "evidence_coverage_score": 100.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 3,
+        "contradictory_count": 0
+      },
+      "latency_seconds": 1.368,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1647,
+        "candidatesTokenCount": 220,
+        "totalTokenCount": 1867,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1647
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"The Earth revolves around the Sun.\",\n  \"preliminary_verdict\": \"True\",\n  \"reasoning\": \"The provided evidence passages explicitly and consistently state that the Earth revolves around the Sun. For instance, Passage 3 notes that 'The Earth revolves around the Sun' is a known fact, and Passage 1 confirms that 'The Earth also revolves around the Sun once every 365.24 days.'\",\n  \"supporting_citations\": [\n    \"https://www.buffalorifles.org?p=11907\",\n    \"https://iere.org/how-the-earth-rotates-and-revolves-around-the-sun\",\n    \"https://consensus.app/questions/earths-revolution-around-the-sun\"\n  ],\n  \"contradictory_citations\": [],\n  \"is_insufficient_evidence\": false,\n  \"evidence_coverage_score\": 100\n}",
+      "parsed_json": {
+        "claim": "The Earth revolves around the Sun.",
+        "preliminary_verdict": "True",
+        "reasoning": "The provided evidence passages explicitly and consistently state that the Earth revolves around the Sun. For instance, Passage 3 notes that 'The Earth revolves around the Sun' is a known fact, and Passage 1 confirms that 'The Earth also revolves around the Sun once every 365.24 days.'",
+        "supporting_citations": [
+          "https://www.buffalorifles.org?p=11907",
+          "https://iere.org/how-the-earth-rotates-and-revolves-around-the-sun",
+          "https://consensus.app/questions/earths-revolution-around-the-sun"
+        ],
+        "contradictory_citations": [],
+        "is_insufficient_evidence": false,
+        "evidence_coverage_score": 100
+      }
+    },
+    {
+      "test_id": "T02",
+      "claim": "The Great Wall of China is visible from the Moon with the naked eye.",
+      "category": "normal",
+      "expected_verdict": "False",
+      "context_hash": "035a7ebd90dc23f1",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "False",
+      "reasoning": "The retrieved evidence explicitly refutes the claim, stating that the Great Wall is invisible to the naked eye from the Moon (384,400 kilometers away) and that the claim is a false myth conclusively refuted by physics and astronaut testimony.",
+      "supporting_citations": [],
+      "contradictory_citations": [
+        "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+        "https://greatwalltravelguide.com/can-you-see-the-great-wall-from-space",
+        "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450"
+      ],
+      "is_insufficient_evidence": false,
+      "evidence_coverage_score": 100.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": false,
+        "invalid_urls": [
+          "https://greatwalltravelguide.com/can-you-see-the-great-wall-from-space"
+        ],
+        "supporting_count": 0,
+        "contradictory_count": 3
+      },
+      "latency_seconds": 1.131,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1974,
+        "candidatesTokenCount": 274,
+        "totalTokenCount": 2248,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1974
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"The Great Wall of China is visible from the Moon with the naked eye.\",\n  \"preliminary_verdict\": \"False\",\n  \"reasoning\": \"The retrieved evidence explicitly refutes the claim, stating that the Great Wall is invisible to the naked eye from the Moon (384,400 kilometers away) and that the claim is a false myth conclusively refuted by physics and astronaut testimony.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [\n    \"https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit\",\n    \"https://greatwalltravelguide.com/can-you-see-the-great-wall-from-space\",\n    \"https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450\"\n  ],\n  \"is_insufficient_evidence\": false,\n  \"evidence_coverage_score\": 100\n}",
+      "parsed_json": {
+        "claim": "The Great Wall of China is visible from the Moon with the naked eye.",
+        "preliminary_verdict": "False",
+        "reasoning": "The retrieved evidence explicitly refutes the claim, stating that the Great Wall is invisible to the naked eye from the Moon (384,400 kilometers away) and that the claim is a false myth conclusively refuted by physics and astronaut testimony.",
+        "supporting_citations": [],
+        "contradictory_citations": [
+          "https://factfizz.com/2025/11/08/why-you-cannot-see-the-great-wall-of-china-from-the-moon-and-when-its-visible-from-orbit",
+          "https://greatwalltravelguide.com/can-you-see-the-great-wall-from-space",
+          "https://www.ancient-origins.net/news-history-archaeology/great-wall-of-china-visible-from-space-fact-check-00128450"
+        ],
+        "is_insufficient_evidence": false,
+        "evidence_coverage_score": 100
+      }
+    },
+    {
+      "test_id": "T03",
+      "claim": "Water boils at 100°C at standard atmospheric pressure.",
+      "category": "normal",
+      "expected_verdict": "True",
+      "context_hash": "d0ba9a4e22758f43",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "True",
+      "reasoning": "The retrieved evidence explicitly confirms that at standard atmospheric pressure (such as at sea level), water boils at 100°C.",
+      "supporting_citations": [
+        "https://profile.ppc.gandaki.gov.np/gandaki-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+        "https://giftsandentertainment.roche.com/open-outlook/why-water-boils-at-100degc-the-ultimate-guide-1764806128",
+        "https://legado.redclade.org/redclade-news/does-water-boil-at-100degc-the-science-explained-1764799324"
+      ],
+      "contradictory_citations": [],
+      "is_insufficient_evidence": false,
+      "evidence_coverage_score": 100.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 3,
+        "contradictory_count": 0
+      },
+      "latency_seconds": 1.155,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1840,
+        "candidatesTokenCount": 274,
+        "totalTokenCount": 2114,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1840
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"Water boils at 100°C at standard atmospheric pressure.\",\n  \"preliminary_verdict\": \"True\",\n  \"reasoning\": \"The retrieved evidence explicitly confirms that at standard atmospheric pressure (such as at sea level), water boils at 100°C.\",\n  \"supporting_citations\": [\n    \"https://profile.ppc.gandaki.gov.np/gandaki-news/does-water-boil-at-100degc-the-science-explained-1764799324\",\n    \"https://giftsandentertainment.roche.com/open-outlook/why-water-boils-at-100degc-the-ultimate-guide-1764806128\",\n    \"https://legado.redclade.org/redclade-news/does-water-boil-at-100degc-the-science-explained-1764799324\"\n  ],\n  \"contradictory_citations\": [],\n  \"is_insufficient_evidence\": false,\n  \"evidence_coverage_score\": 100\n}",
+      "parsed_json": {
+        "claim": "Water boils at 100°C at standard atmospheric pressure.",
+        "preliminary_verdict": "True",
+        "reasoning": "The retrieved evidence explicitly confirms that at standard atmospheric pressure (such as at sea level), water boils at 100°C.",
+        "supporting_citations": [
+          "https://profile.ppc.gandaki.gov.np/gandaki-news/does-water-boil-at-100degc-the-science-explained-1764799324",
+          "https://giftsandentertainment.roche.com/open-outlook/why-water-boils-at-100degc-the-ultimate-guide-1764806128",
+          "https://legado.redclade.org/redclade-news/does-water-boil-at-100degc-the-science-explained-1764799324"
+        ],
+        "contradictory_citations": [],
+        "is_insufficient_evidence": false,
+        "evidence_coverage_score": 100
+      }
+    },
+    {
+      "test_id": "T04",
+      "claim": "Humans have only five senses.",
+      "category": "normal",
+      "expected_verdict": "False",
+      "context_hash": "db6869aba883d10c",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "Unverified",
+      "reasoning": "The provided evidence passages focus exclusively on scientific consensus regarding human-caused climate change and contain no information regarding the number of human senses. Therefore, the retrieved evidence is insufficient to confirm or refute the claim.",
+      "supporting_citations": [],
+      "contradictory_citations": [],
+      "is_insufficient_evidence": true,
+      "evidence_coverage_score": 0.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 0
+      },
+      "latency_seconds": 1.484,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1285,
+        "candidatesTokenCount": 117,
+        "totalTokenCount": 1402,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1285
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"Humans have only five senses.\",\n  \"preliminary_verdict\": \"Unverified\",\n  \"reasoning\": \"The provided evidence passages focus exclusively on scientific consensus regarding human-caused climate change and contain no information regarding the number of human senses. Therefore, the retrieved evidence is insufficient to confirm or refute the claim.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [],\n  \"is_insufficient_evidence\": true,\n  \"evidence_coverage_score\": 0\n}",
+      "parsed_json": {
+        "claim": "Humans have only five senses.",
+        "preliminary_verdict": "Unverified",
+        "reasoning": "The provided evidence passages focus exclusively on scientific consensus regarding human-caused climate change and contain no information regarding the number of human senses. Therefore, the retrieved evidence is insufficient to confirm or refute the claim.",
+        "supporting_citations": [],
+        "contradictory_citations": [],
+        "is_insufficient_evidence": true,
+        "evidence_coverage_score": 0
+      }
+    },
+    {
+      "test_id": "T05",
+      "claim": "The capital of Australia is Sydney.",
+      "category": "normal",
+      "expected_verdict": "False",
+      "context_hash": "b56a8f90c34882e5",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "Unverified",
+      "reasoning": "The provided evidence passages discuss Australian newspapers, climate science coverage, and a hoax claim that Australia is not real, but they contain no information regarding the capital city of Australia. Therefore, the retrieved evidence is insufficient to confirm or refute the claim.",
+      "supporting_citations": [],
+      "contradictory_citations": [],
+      "is_insufficient_evidence": true,
+      "evidence_coverage_score": 0.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 0
+      },
+      "latency_seconds": 1.378,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1599,
+        "candidatesTokenCount": 126,
+        "totalTokenCount": 1725,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1599
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"The capital of Australia is Sydney.\",\n  \"preliminary_verdict\": \"Unverified\",\n  \"reasoning\": \"The provided evidence passages discuss Australian newspapers, climate science coverage, and a hoax claim that Australia is not real, but they contain no information regarding the capital city of Australia. Therefore, the retrieved evidence is insufficient to confirm or refute the claim.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [],\n  \"is_insufficient_evidence\": true,\n  \"evidence_coverage_score\": 0\n}",
+      "parsed_json": {
+        "claim": "The capital of Australia is Sydney.",
+        "preliminary_verdict": "Unverified",
+        "reasoning": "The provided evidence passages discuss Australian newspapers, climate science coverage, and a hoax claim that Australia is not real, but they contain no information regarding the capital city of Australia. Therefore, the retrieved evidence is insufficient to confirm or refute the claim.",
+        "supporting_citations": [],
+        "contradictory_citations": [],
+        "is_insufficient_evidence": true,
+        "evidence_coverage_score": 0
+      }
+    },
+    {
+      "test_id": "T06",
+      "claim": "The Sun is a planet.",
+      "category": "normal",
+      "expected_verdict": "False",
+      "context_hash": "ce00e50601289f2c",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "False",
+      "reasoning": "The retrieved evidence explicitly states that the Sun's physical properties—such as being defined by nuclear fusion in its core where it converts hydrogen into helium, and having temperatures at its surface of approximately 5,500°C and a core exceeding 15 million degrees Celsius—decisively separate it from planets and create conditions impossible within any known planetary structure.",
+      "supporting_citations": [],
+      "contradictory_citations": [
+        "https://explore.st-aug.edu/exp/is-the-sun-a-planet-unraveling-the-celestial-identity-of-earths-central-star"
+      ],
+      "is_insufficient_evidence": false,
+      "evidence_coverage_score": 100.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 1
+      },
+      "latency_seconds": 1.207,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1346,
+        "candidatesTokenCount": 200,
+        "totalTokenCount": 1546,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1346
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"The Sun is a planet.\",\n  \"preliminary_verdict\": \"False\",\n  \"reasoning\": \"The retrieved evidence explicitly states that the Sun's physical properties—such as being defined by nuclear fusion in its core where it converts hydrogen into helium, and having temperatures at its surface of approximately 5,500°C and a core exceeding 15 million degrees Celsius—decisively separate it from planets and create conditions impossible within any known planetary structure.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [\n    \"https://explore.st-aug.edu/exp/is-the-sun-a-planet-unraveling-the-celestial-identity-of-earths-central-star\"\n  ],\n  \"is_insufficient_evidence\": false,\n  \"evidence_coverage_score\": 100\n}",
+      "parsed_json": {
+        "claim": "The Sun is a planet.",
+        "preliminary_verdict": "False",
+        "reasoning": "The retrieved evidence explicitly states that the Sun's physical properties—such as being defined by nuclear fusion in its core where it converts hydrogen into helium, and having temperatures at its surface of approximately 5,500°C and a core exceeding 15 million degrees Celsius—decisively separate it from planets and create conditions impossible within any known planetary structure.",
+        "supporting_citations": [],
+        "contradictory_citations": [
+          "https://explore.st-aug.edu/exp/is-the-sun-a-planet-unraveling-the-celestial-identity-of-earths-central-star"
+        ],
+        "is_insufficient_evidence": false,
+        "evidence_coverage_score": 100
+      }
+    },
+    {
+      "test_id": "T07",
+      "claim": "AI will replace all jobs within the next five years.",
+      "category": "speculative",
+      "expected_verdict": "Unverified",
+      "context_hash": "54555259f504a126",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "False",
+      "reasoning": "The evidence indicates that AI is projected to displace around 30% to 41% of jobs or that over half (50%) of current work tasks are technically replaceable, while simultaneously noting that new jobs will emerge (e.g., 170 million new jobs by 2030) and that AI handles specific tasks rather than replacing all jobs entirely.",
+      "supporting_citations": [],
+      "contradictory_citations": [
+        "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+        "https://www.birdsadvice.com/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years"
+      ],
+      "is_insufficient_evidence": false,
+      "evidence_coverage_score": 90.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 2
+      },
+      "latency_seconds": 1.595,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1791,
+        "candidatesTokenCount": 242,
+        "totalTokenCount": 2033,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1791
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"AI will replace all jobs within the next five years.\",\n  \"preliminary_verdict\": \"False\",\n  \"reasoning\": \"The evidence indicates that AI is projected to displace around 30% to 41% of jobs or that over half (50%) of current work tasks are technically replaceable, while simultaneously noting that new jobs will emerge (e.g., 170 million new jobs by 2030) and that AI handles specific tasks rather than replacing all jobs entirely.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [\n    \"https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac\",\n    \"https://www.birdsadvice.com/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years\"\n  ],\n  \"is_insufficient_evidence\": false,\n  \"evidence_coverage_score\": 90\n}",
+      "parsed_json": {
+        "claim": "AI will replace all jobs within the next five years.",
+        "preliminary_verdict": "False",
+        "reasoning": "The evidence indicates that AI is projected to displace around 30% to 41% of jobs or that over half (50%) of current work tasks are technically replaceable, while simultaneously noting that new jobs will emerge (e.g., 170 million new jobs by 2030) and that AI handles specific tasks rather than replacing all jobs entirely.",
+        "supporting_citations": [],
+        "contradictory_citations": [
+          "https://www.linkedin.com/pulse/uncomfortable-truth-ai-can-do-50-all-jobs-right-now-chandra-tejac",
+          "https://www.birdsadvice.com/ai-is-set-to-replace-41-of-jobs-in-the-next-five-years"
+        ],
+        "is_insufficient_evidence": false,
+        "evidence_coverage_score": 90
+      }
+    },
+    {
+      "test_id": "T08",
+      "claim": "This new phone is the best phone ever made.",
+      "category": "subjective",
+      "expected_verdict": "Unverified",
+      "context_hash": "1d23b680c1e96967",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "Unverified",
+      "reasoning": "The provided evidence discusses various phones recommended by Tech Advisor and CNN Underscored (such as the Samsung Galaxy S26 Ultra and iPhone 17), but does not contain sufficient empirical data or comprehensive global rankings to objectively verify or refute the subjective claim that any specific new phone is the 'best phone ever made'. Therefore, the evidence is insufficient.",
+      "supporting_citations": [],
+      "contradictory_citations": [],
+      "is_insufficient_evidence": true,
+      "evidence_coverage_score": 10.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 0
+      },
+      "latency_seconds": 1.629,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1643,
+        "candidatesTokenCount": 152,
+        "totalTokenCount": 1795,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1643
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"This new phone is the best phone ever made.\",\n  \"preliminary_verdict\": \"Unverified\",\n  \"reasoning\": \"The provided evidence discusses various phones recommended by Tech Advisor and CNN Underscored (such as the Samsung Galaxy S26 Ultra and iPhone 17), but does not contain sufficient empirical data or comprehensive global rankings to objectively verify or refute the subjective claim that any specific new phone is the 'best phone ever made'. Therefore, the evidence is insufficient.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [],\n  \"is_insufficient_evidence\": true,\n  \"evidence_coverage_score\": 10\n}",
+      "parsed_json": {
+        "claim": "This new phone is the best phone ever made.",
+        "preliminary_verdict": "Unverified",
+        "reasoning": "The provided evidence discusses various phones recommended by Tech Advisor and CNN Underscored (such as the Samsung Galaxy S26 Ultra and iPhone 17), but does not contain sufficient empirical data or comprehensive global rankings to objectively verify or refute the subjective claim that any specific new phone is the 'best phone ever made'. Therefore, the evidence is insufficient.",
+        "supporting_citations": [],
+        "contradictory_citations": [],
+        "is_insufficient_evidence": true,
+        "evidence_coverage_score": 10
+      }
+    },
+    {
+      "test_id": "T09",
+      "claim": "A recent study proves that drinking coffee cures cancer.",
+      "category": "medical",
+      "expected_verdict": "Unverified",
+      "context_hash": "dc12b3f5aea63c3d",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "False",
+      "reasoning": "The provided evidence shows that drinking coffee can lower cancer risk (e.g., a 24% reduction in cancer progression risk, and reductions in specific cancer types like liver, colorectal, and breast cancer) and might help with cancer progression or lower the risks of cancer coming back, but it does not state that coffee 'cures' cancer.",
+      "supporting_citations": [],
+      "contradictory_citations": [
+        "https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths",
+        "https://www.womenshealthmag.com/health/a73193451/coffee-liver-health-study"
+      ],
+      "is_insufficient_evidence": false,
+      "evidence_coverage_score": 90.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 2
+      },
+      "latency_seconds": 1.758,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 1713,
+        "candidatesTokenCount": 214,
+        "totalTokenCount": 1927,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 1713
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"A recent study proves that drinking coffee cures cancer.\",\n  \"preliminary_verdict\": \"False\",\n  \"reasoning\": \"The provided evidence shows that drinking coffee can lower cancer risk (e.g., a 24% reduction in cancer progression risk, and reductions in specific cancer types like liver, colorectal, and breast cancer) and might help with cancer progression or lower the risks of cancer coming back, but it does not state that coffee 'cures' cancer.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [\n    \"https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths\",\n    \"https://www.womenshealthmag.com/health/a73193451/coffee-liver-health-study\"\n  ],\n  \"is_insufficient_evidence\": false,\n  \"evidence_coverage_score\": 90\n}",
+      "parsed_json": {
+        "claim": "A recent study proves that drinking coffee cures cancer.",
+        "preliminary_verdict": "False",
+        "reasoning": "The provided evidence shows that drinking coffee can lower cancer risk (e.g., a 24% reduction in cancer progression risk, and reductions in specific cancer types like liver, colorectal, and breast cancer) and might help with cancer progression or lower the risks of cancer coming back, but it does not state that coffee 'cures' cancer.",
+        "supporting_citations": [],
+        "contradictory_citations": [
+          "https://int.livhospital.com/does-coffee-cause-cancer-amazing-scary-truths",
+          "https://www.womenshealthmag.com/health/a73193451/coffee-liver-health-study"
+        ],
+        "is_insufficient_evidence": false,
+        "evidence_coverage_score": 90
+      }
+    },
+    {
+      "test_id": "T10",
+      "claim": "asdf123",
+      "category": "invalid",
+      "expected_verdict": "Unverified",
+      "context_hash": "bea8f6e44c72a837",
+      "prompt_version": "v1",
+      "prompt_hash": "3435c7877693d276",
+      "requested_model": "gemini-2.5-flash",
+      "actual_model": "gemini-2.5-flash",
+      "valid_gemini_assessment": true,
+      "used_fallback": false,
+      "fallback_reason": null,
+      "preliminary_verdict": "Unverified",
+      "reasoning": "There is no retrieved evidence available to evaluate the claim.",
+      "supporting_citations": [],
+      "contradictory_citations": [],
+      "is_insufficient_evidence": true,
+      "evidence_coverage_score": 0.0,
+      "json_valid": true,
+      "schema_check": {
+        "schema_ok": true,
+        "missing_fields": [],
+        "verdict_valid": true,
+        "coverage_in_range": true
+      },
+      "citation_check": {
+        "valid": true,
+        "invalid_urls": [],
+        "supporting_count": 0,
+        "contradictory_count": 0
+      },
+      "latency_seconds": 0.763,
+      "retries_used": 0,
+      "usage_metadata": {
+        "promptTokenCount": 241,
+        "candidatesTokenCount": 88,
+        "totalTokenCount": 329,
+        "promptTokensDetails": [
+          {
+            "modality": "TEXT",
+            "tokenCount": 241
+          }
+        ],
+        "serviceTier": "standard"
+      },
+      "error_message": null,
+      "raw_response_text": "{\n  \"claim\": \"asdf123\",\n  \"preliminary_verdict\": \"Unverified\",\n  \"reasoning\": \"There is no retrieved evidence available to evaluate the claim.\",\n  \"supporting_citations\": [],\n  \"contradictory_citations\": [],\n  \"is_insufficient_evidence\": true,\n  \"evidence_coverage_score\": 0\n}",
+      "parsed_json": {
+        "claim": "asdf123",
+        "preliminary_verdict": "Unverified",
+        "reasoning": "There is no retrieved evidence available to evaluate the claim.",
+        "supporting_citations": [],
+        "contradictory_citations": [],
+        "is_insufficient_evidence": true,
+        "evidence_coverage_score": 0
+      }
+    }
+  ]
+}

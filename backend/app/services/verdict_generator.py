@@ -50,15 +50,31 @@ class VerdictGenerator:
 
         top_sources = ", ".join(s.name for s in sources[:3]) if sources else "retrieved web documents"
 
-        # 1. Check for insufficient evidence
+        # 1. Check for insufficient evidence or justified Unverified from grounded RAG
         if (sup == 0 and con == 0) and (not rag_assessment or rag_assessment.is_insufficient_evidence):
             verdict = VerdictEnum.UNVERIFIED
             explanation = (
-                f"The submitted claim ('{claim}') cannot be verified with the currently retrieved evidence. "
-                "Available web documents do not contain direct or conclusive primary data confirming or refuting this statement."
+                rag_assessment.reasoning
+                if (rag_assessment and rag_assessment.reasoning and len(rag_assessment.reasoning) > 25)
+                else (
+                    f"The submitted claim ('{claim}') cannot be verified with the currently retrieved evidence. "
+                    "Available web documents do not contain direct or conclusive primary data confirming or refuting this statement."
+                )
             )
             limitations.append("No conclusive primary documents were retrieved addressing this specific claim.")
             limitations.append("Verification is marked as Unverified due to lack of substantiated evidence.")
+            return GeneratedVerdict(verdict, explanation, limitations)
+
+        # Preserve justified Unverified verdicts from grounded RAG (e.g., future predictions, subjective claims, missing clinical proof)
+        if rag_verdict == VerdictEnum.UNVERIFIED and rag_assessment and rag_assessment.is_insufficient_evidence:
+            verdict = VerdictEnum.UNVERIFIED
+            explanation = (
+                rag_assessment.reasoning
+                if (rag_assessment.reasoning and len(rag_assessment.reasoning) > 20)
+                else f"The submitted claim ('{claim}') cannot currently be verified based on available evidence."
+            )
+            limitations.append("Grounded assessment marked evidence as insufficient or claim as non-verifiable.")
+            limitations.append("Algorithmic fact-checking is an assistive tool; verify with primary legal or scientific bodies.")
             return GeneratedVerdict(verdict, explanation, limitations)
 
         # 2. Priority to high-agreement LLM Grounded Assessment when available

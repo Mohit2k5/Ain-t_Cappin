@@ -1,3 +1,4 @@
+import re
 from enum import Enum
 from typing import Any, List, Optional
 from pydantic import BaseModel, Field, field_validator
@@ -76,6 +77,25 @@ class FactCheckRequest(BaseModel):
             raise ValueError("Claim must contain at least 3 non-whitespace characters.")
         if len(trimmed) > 1000:
             raise ValueError("Claim exceeds maximum allowed length of 1000 characters.")
+
+        # Conservative meaningless-input validation:
+        # Reject pure symbols/digits, single-token gibberish, keyboard walks, or unpronounceable consonant clusters,
+        # while keeping valid short multi-word claims ("Ice melts.", "Earth is round.") intact.
+        alpha_tokens = re.findall(r"[A-Za-z]+", trimmed)
+        if not alpha_tokens:
+            raise ValueError("Please enter a meaningful factual claim that can be verified.")
+
+        words = [w for w in re.split(r"\s+", trimmed) if w]
+        if len(words) == 1:
+            token = words[0].lower()
+            has_digits = any(ch.isdigit() for ch in token)
+            has_vowels = any(ch in "aeiouy" for ch in token)
+            is_keyboard_walk = any(
+                seq in token for seq in ("qwerty", "asdf", "zxcv", "qazwsx", "12345")
+            )
+            if has_digits or not has_vowels or is_keyboard_walk or len(token) >= 6:
+                raise ValueError("Please enter a meaningful factual claim that can be verified.")
+
         return trimmed
 
 

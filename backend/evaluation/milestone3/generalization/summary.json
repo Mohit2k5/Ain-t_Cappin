@@ -1,0 +1,7 @@
+{
+  "baseline_version": "v1",
+  "final_version": "v3",
+  "total_cases": 10,
+  "baseline_expected_agreement": "9/10",
+  "final_expected_agreement": "10/10"
+}

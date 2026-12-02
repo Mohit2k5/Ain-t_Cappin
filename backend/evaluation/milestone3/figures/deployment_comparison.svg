@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="540" viewBox="0 0 900 540" style="background:#0f172a;font-family:Segoe UI,Arial,sans-serif;">
+<text x="450" y="42" fill="#f8fafc" font-size="22" font-weight="bold" text-anchor="middle">End-to-End Application Pass Rate by Embedding Mode (Prompt V3)</text>
+<text x="450" y="68" fill="#94a3b8" font-size="14" text-anchor="middle">10 Original Milestone 2 Cases (T01-T09 Verdict + T10 HTTP 422 Validation) | Production Pending Deploy</text>
+<line x1="100" y1="450.0" x2="840" y2="450.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="455.0" fill="#94a3b8" font-size="12" text-anchor="end">0.0</text>
+<line x1="100" y1="380.0" x2="840" y2="380.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="385.0" fill="#94a3b8" font-size="12" text-anchor="end">2.0</text>
+<line x1="100" y1="310.0" x2="840" y2="310.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="315.0" fill="#94a3b8" font-size="12" text-anchor="end">4.0</text>
+<line x1="100" y1="240.0" x2="840" y2="240.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="245.0" fill="#94a3b8" font-size="12" text-anchor="end">6.0</text>
+<line x1="100" y1="170.0" x2="840" y2="170.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="175.0" fill="#94a3b8" font-size="12" text-anchor="end">8.0</text>
+<line x1="100" y1="100.0" x2="840" y2="100.0" stroke="#1e293b" stroke-width="1"/>
+<text x="88" y="105.0" fill="#94a3b8" font-size="12" text-anchor="end">10.0</text>
+<line x1="100" y1="100" x2="100" y2="450" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="450" x2="840" y2="450" stroke="#475569" stroke-width="2"/>
+<text x="28" y="275" fill="#cbd5e1" font-size="14" text-anchor="middle" transform="rotate(-90 28 275)">Passed Cases (/10)</text>
+<rect x="240.0" y="135.0" width="90.0" height="315.0" rx="6" fill="#38bdf8"/>
+<text x="285.0" y="125.0" fill="#f8fafc" font-size="15" font-weight="bold" text-anchor="middle">9.00</text>
+<text x="285.0" y="478" fill="#e2e8f0" font-size="14" font-weight="bold" text-anchor="middle">Local Transformer (E4)</text>
+<rect x="610.0" y="100.0" width="90.0" height="350.0" rx="6" fill="#10b981"/>
+<text x="655.0" y="90.0" fill="#f8fafc" font-size="15" font-weight="bold" text-anchor="middle">10.00</text>
+<text x="655.0" y="478" fill="#e2e8f0" font-size="14" font-weight="bold" text-anchor="middle">Local Lightweight (E5)</text>
+</svg>
